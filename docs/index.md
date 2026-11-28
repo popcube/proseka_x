@@ -1,7 +1,7 @@
 
 ## プロセカX(旧Twitter) 投稿記録
 当サイトは非公式です。プロセカ運営とは関係がありません。
-### 最終更新：2026/11/28 20:14
+### 最終更新：2026/11/29 03:58
 
 <div class="highlight" id="maint-ongoing-0" style="display: none;"><div class="gd">
 【メンテナンス実施中】
@@ -25,6 +25,30 @@
 
 ---
 
+**DATE**: 11/28（土） 21:33
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2126655646686990442"></a>
+</blockquote>
+
+---
+
+**DATE**: 11/28（土） 20:59
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2126647118068920588"></a>
+</blockquote>
+
+---
+
+**DATE**: 11/28（土） 20:01
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2126632497085878454"></a>
+</blockquote>
+
+---
+
 **DATE**: 11/28（土） 19:30
 <br>
 <blockquote class="twitter-tweet">
@@ -41,27 +65,47 @@
 
 ---
 
+**DATE**: 11/28（土） 16:00
+<br>
+[💫総集編イ...](https://x.com/pj_sekai/status/2126571794270130458)
+<br>
+#セカイの4コマ #レオニ
+
+---
+
 **DATE**: 11/28（土） 14:38
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2126551162396745817"></a>
-</blockquote>
+[【お知らせ...](https://x.com/pj_sekai/status/2126551162396745817)
+
+---
+
+**DATE**: 11/28（土） 14:00
+<br>
+[💫総集編イ...](https://x.com/pj_sekai/status/2126541600104857782)
+<br>
+#セカイの4コマ #レオニ
 
 ---
 
 **DATE**: 11/28（土） 13:01
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2126526755821568165"></a>
-</blockquote>
+[#コネクト...](https://x.com/pj_sekai/status/2126526755821568165)
+<br>
+#コネクトライブ #コネクトライブ
+
+---
+
+**DATE**: 11/28（土） 12:13
+<br>
+[#コネクト...](https://x.com/pj_sekai/status/2126514873530282060)
+<br>
+#コネクトライブ
 
 ---
 
 **DATE**: 11/28（土） 12:11
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2126514281764245506"></a>
-</blockquote>
+[本日12時...](https://x.com/pj_sekai/status/2126514281764245506)
 
 ---
 
@@ -547,13 +591,13 @@
 
 **DATE**: 11/24（火） 18:01
 <br>
-[フレームは...](https://x.com/pj_sekai/status/2125152694319174113)
+[11月25...](https://x.com/pj_sekai/status/2125152694004482464)
 
 ---
 
 **DATE**: 11/24（火） 18:01
 <br>
-[11月25...](https://x.com/pj_sekai/status/2125152694004482464)
+[フレームは...](https://x.com/pj_sekai/status/2125152694319174113)
 
 ---
 
@@ -2088,13 +2132,13 @@
 
 **DATE**: 10/25（日） 17:01
 <br>
-[みのり・遥...](https://x.com/pj_sekai/status/2114265958667997486)
+[愛莉・雫の...](https://x.com/pj_sekai/status/2114265958982574354)
 
 ---
 
 **DATE**: 10/25（日） 17:01
 <br>
-[愛莉・雫の...](https://x.com/pj_sekai/status/2114265958982574354)
+[みのり・遥...](https://x.com/pj_sekai/status/2114265958667997486)
 
 ---
 
@@ -2776,13 +2820,13 @@
 
 **DATE**: 10/12（月） 12:16
 <br>
-[「Soun...](https://x.com/pj_sekai/status/2109483323798286336)
+[【先輩から...](https://x.com/pj_sekai/status/2109483326067372201)
 
 ---
 
 **DATE**: 10/12（月） 12:16
 <br>
-[【先輩から...](https://x.com/pj_sekai/status/2109483326067372201)
+[「Soun...](https://x.com/pj_sekai/status/2109483323798286336)
 
 ---
 
@@ -4771,56 +4815,6 @@
 [🌈プロセカ...](https://x.com/pj_sekai/status/2092560384331026538)
 <br>
 #プロセカ放送局
-
----
-
-**DATE**: 08/26（水） 19:30 「**プロセカ放送局 第35回**」 放送開始
-
----
-
-**DATE**: 08/26（水） 18:06
-<br>
-[このあと1...](https://x.com/pj_sekai/status/2092539121998913940)
-
----
-
-**DATE**: 08/26（水） 18:04
-<br>
-[🏮#プロセ...](https://x.com/pj_sekai/status/2092538749506986198)
-<br>
-#プロセカあやかし横丁の夏休み #モモジャン
-
----
-
-**DATE**: 08/26（水） 15:07
-<br>
-[🎤初音ミク...](https://x.com/pj_sekai/status/2092494081134096404)
-
----
-
-**DATE**: 08/26（水） 12:30
-<br>
-[本日19:...](https://x.com/pj_sekai/status/2092454491295477776)
-
----
-
-**DATE**: 08/26（水） 12:22
-<br>
-[一部端末で...](https://x.com/pj_sekai/status/2092452573609623929)
-
----
-
-**DATE**: 08/26（水） 12:20
-<br>
-[「プロジェ...](https://x.com/pj_sekai/status/2092452015880458342)
-<br>
-#セカイの4コマ
-
----
-
-**DATE**: 08/26（水） 12:01
-<br>
-[☘️MOR...](https://x.com/pj_sekai/status/2092447189100331207)
 
 <script>
 let nowDt = new Date();
