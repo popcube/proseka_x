@@ -1,7 +1,7 @@
 
 ## プロセカX(旧Twitter) 投稿記録
 当サイトは非公式です。プロセカ運営とは関係がありません。
-### 最終更新：2026/11/29 09:54
+### 最終更新：2026/11/29 13:39
 
 <div class="highlight" id="maint-ongoing-0" style="display: none;"><div class="gd">
 【メンテナンス実施中】
@@ -21,6 +21,22 @@
 <br>
 <blockquote class="twitter-tweet">
 <a href="https://twitter.com/pj_sekai/status/2116726928166064405"></a>
+</blockquote>
+
+---
+
+**DATE**: 11/29（日） 12:01
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2126874054485528818"></a>
+</blockquote>
+
+---
+
+**DATE**: 11/29（日） 12:00
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2126873785546489950"></a>
 </blockquote>
 
 ---
@@ -51,17 +67,17 @@
 
 **DATE**: 11/28（土） 19:30
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2126624642408546486"></a>
-</blockquote>
+[💫総集編イ...](https://x.com/pj_sekai/status/2126624642408546486)
+<br>
+#セカイの4コマ #レオニ
 
 ---
 
 **DATE**: 11/28（土） 19:23
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2126622983020310887"></a>
-</blockquote>
+[#コネクト...](https://x.com/pj_sekai/status/2126622983020310887)
+<br>
+#コネクトライブ #コネクトライブ
 
 ---
 
