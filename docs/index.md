@@ -1,7 +1,7 @@
 
 ## プロセカX(旧Twitter) 投稿記録
 当サイトは非公式です。プロセカ運営とは関係がありません。
-### 最終更新：2026/11/29 13:39
+### 最終更新：2026/11/29 20:19
 
 <div class="highlight" id="maint-ongoing-0" style="display: none;"><div class="gd">
 【メンテナンス実施中】
@@ -25,6 +25,30 @@
 
 ---
 
+**DATE**: 11/29（日） 18:00
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2126964433817891203"></a>
+</blockquote>
+
+---
+
+**DATE**: 11/29（日） 14:17
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2126908481672557014"></a>
+</blockquote>
+
+---
+
+**DATE**: 11/29（日） 13:04
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2126889947986894893"></a>
+</blockquote>
+
+---
+
 **DATE**: 11/29（日） 12:01
 <br>
 <blockquote class="twitter-tweet">
@@ -41,27 +65,33 @@
 
 ---
 
+**DATE**: 11/29（日） 10:00
+<br>
+[💫総集編イ...](https://x.com/pj_sekai/status/2126843586897392092)
+<br>
+#セカイの4コマ #レオニ
+
+---
+
 **DATE**: 11/28（土） 21:33
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2126655646686990442"></a>
-</blockquote>
+[【お知らせ...](https://x.com/pj_sekai/status/2126655646686990442)
 
 ---
 
 **DATE**: 11/28（土） 20:59
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2126647118068920588"></a>
-</blockquote>
+[#コネクト...](https://x.com/pj_sekai/status/2126647118068920588)
+<br>
+#コネクトライブ #コネクトライブ
 
 ---
 
 **DATE**: 11/28（土） 20:01
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2126632497085878454"></a>
-</blockquote>
+[#コネクト...](https://x.com/pj_sekai/status/2126632497085878454)
+<br>
+#コネクトライブ #コネクトライブ
 
 ---
 
@@ -631,13 +661,13 @@
 
 **DATE**: 11/24（火） 18:01
 <br>
-[11月25...](https://x.com/pj_sekai/status/2125152694004482464)
+[フレームは...](https://x.com/pj_sekai/status/2125152694319174113)
 
 ---
 
 **DATE**: 11/24（火） 18:01
 <br>
-[フレームは...](https://x.com/pj_sekai/status/2125152694319174113)
+[11月25...](https://x.com/pj_sekai/status/2125152694004482464)
 
 ---
 
@@ -2172,13 +2202,13 @@
 
 **DATE**: 10/25（日） 17:01
 <br>
-[みのり・遥...](https://x.com/pj_sekai/status/2114265958667997486)
+[愛莉・雫の...](https://x.com/pj_sekai/status/2114265958982574354)
 
 ---
 
 **DATE**: 10/25（日） 17:01
 <br>
-[愛莉・雫の...](https://x.com/pj_sekai/status/2114265958982574354)
+[みのり・遥...](https://x.com/pj_sekai/status/2114265958667997486)
 
 ---
 
@@ -4347,18 +4377,6 @@
 [「プロジェ...](https://x.com/pj_sekai/status/2092809329871085955)
 <br>
 #セカイの4コマ #暁山瑞希誕生祭2026
-
----
-
-**DATE**: 08/27（木） 11:11
-<br>
-[【アップデ...](https://x.com/pj_sekai/status/2092797171821322529)
-
----
-
-**DATE**: 08/27（木） 11:11
-<br>
-[【メンテナ...](https://x.com/pj_sekai/status/2092797024387375614)
 
 <script>
 let nowDt = new Date();
