@@ -1,7 +1,7 @@
 
 ## プロセカX(旧Twitter) 投稿記録
 当サイトは非公式です。プロセカ運営とは関係がありません。
-### 最終更新：2026/11/30 14:10
+### 最終更新：2026/11/30 21:45
 
 
 ---
@@ -11,6 +11,18 @@
 <blockquote class="twitter-tweet">
 <a href="https://twitter.com/pj_sekai/status/2116726928166064405"></a>
 </blockquote>
+
+---
+
+**DATE**: 11/30（月） 19:41
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2127352427435475257"></a>
+</blockquote>
+
+---
+
+**DATE**: 11/30（月） 15:00 イベント「**Spark the Pulse**」 開始
 
 ---
 
@@ -48,9 +60,7 @@
 
 **DATE**: 11/30（月） 12:41
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2127246594974355715"></a>
-</blockquote>
+[【メンテナ...](https://x.com/pj_sekai/status/2127246594974355715)
 
 ---
 
@@ -722,13 +732,13 @@
 
 **DATE**: 11/24（火） 18:01
 <br>
-[フレームは...](https://x.com/pj_sekai/status/2125152694319174113)
+[11月25...](https://x.com/pj_sekai/status/2125152694004482464)
 
 ---
 
 **DATE**: 11/24（火） 18:01
 <br>
-[11月25...](https://x.com/pj_sekai/status/2125152694004482464)
+[フレームは...](https://x.com/pj_sekai/status/2125152694319174113)
 
 ---
 
@@ -4332,48 +4342,6 @@
 **DATE**: 08/28（金） 13:47
 <br>
 [VOCAL...](https://x.com/pj_sekai/status/2093198802656297361)
-
----
-
-**DATE**: 08/28（金） 12:09
-<br>
-[🎶マジカル...](https://x.com/pj_sekai/status/2093174209921081624)
-
----
-
-**DATE**: 08/28（金） 12:09
-<br>
-[本日12時...](https://x.com/pj_sekai/status/2093174091813716006)
-
----
-
-**DATE**: 08/28（金） 12:07
-<br>
-[🎶マジカル...](https://x.com/pj_sekai/status/2093173554833703004)
-
----
-
-**DATE**: 08/28（金） 11:46
-<br>
-[下記楽曲の...](https://x.com/pj_sekai/status/2093168435048128514)
-
----
-
-**DATE**: 08/28（金） 11:45
-<br>
-[【v6.8...](https://x.com/pj_sekai/status/2093168059913838662)
-
----
-
-**DATE**: 08/28（金） 11:44
-<br>
-[【メンテナ...](https://x.com/pj_sekai/status/2093167897690739070)
-
----
-
-**DATE**: 08/28（金） 10:13
-<br>
-[初音ミク「...](https://x.com/pj_sekai/status/2093144981183844724)
 
 <script>
 let nowDt = new Date();
