@@ -1,18 +1,7 @@
 
 ## プロセカX(旧Twitter) 投稿記録
 当サイトは非公式です。プロセカ運営とは関係がありません。
-### 最終更新：2026/11/29 20:19
-
-<div class="highlight" id="maint-ongoing-0" style="display: none;"><div class="gd">
-【メンテナンス実施中】
-</div></div>
-<div class="highlight" id="maint-planned-0" style="display: none;"><div class="gi">
-【メンテナンス予定あり】
-</div></div>
-<div id="maint-0" style="display: none;">
-11/30（月） 08:30 ～ 11:30
-　<a href="https://x.com/pj_sekai/status/2125065425553940760">公式ポスト</a>
-</div>
+### 最終更新：2026/11/30 14:10
 
 
 ---
@@ -25,43 +14,115 @@
 
 ---
 
-**DATE**: 11/29（日） 18:00
+**DATE**: 11/30（月） 12:47
 <br>
 <blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2126964433817891203"></a>
+<a href="https://twitter.com/pj_sekai/status/2127248233332347152"></a>
 </blockquote>
+
+---
+
+**DATE**: 11/30（月） 12:45
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2127247746277195982"></a>
+</blockquote>
+
+---
+
+**DATE**: 11/30（月） 12:44
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2127247344911765510"></a>
+</blockquote>
+
+---
+
+**DATE**: 11/30（月） 12:41
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2127246738616684691"></a>
+</blockquote>
+
+---
+
+**DATE**: 11/30（月） 12:41
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2127246594974355715"></a>
+</blockquote>
+
+---
+
+**DATE**: 11/30（月） 12:20
+<br>
+[【メンテナ...](https://x.com/pj_sekai/status/2127241389037781189)
+
+---
+
+**DATE**: 11/30（月） 11:34
+<br>
+[【メンテナ...](https://x.com/pj_sekai/status/2127229815573123301)
+
+---
+
+**DATE**: 11/29（日） 21:24
+<br>
+[#コネクト...](https://x.com/pj_sekai/status/2127015783981257176)
+<br>
+#コネクトライブ
+
+---
+
+**DATE**: 11/29（日） 21:00 イベント「**Leo/need Memories**」 終了
+
+---
+
+**DATE**: 11/29（日） 20:30
+<br>
+[#コネクト...](https://x.com/pj_sekai/status/2127002228007608810)
+<br>
+#コネクトライブ #コネクトライブ
+
+---
+
+**DATE**: 11/29（日） 18:00
+<br>
+[#コネクト...](https://x.com/pj_sekai/status/2126964433817891203)
+<br>
+#コネクトライブ #コネクトライブ
 
 ---
 
 **DATE**: 11/29（日） 14:17
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2126908481672557014"></a>
-</blockquote>
+[#コネクト...](https://x.com/pj_sekai/status/2126908481672557014)
+<br>
+#コネクトライブ #コネクトライブ
 
 ---
 
 **DATE**: 11/29（日） 13:04
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2126889947986894893"></a>
-</blockquote>
+[#コネクト...](https://x.com/pj_sekai/status/2126889947986894893)
+<br>
+#コネクトライブ #コネクトライブ
 
 ---
 
 **DATE**: 11/29（日） 12:01
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2126874054485528818"></a>
-</blockquote>
+[#コネクト...](https://x.com/pj_sekai/status/2126874054485528818)
+<br>
+#コネクトライブ
 
 ---
 
 **DATE**: 11/29（日） 12:00
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2126873785546489950"></a>
-</blockquote>
+[💫総集編イ...](https://x.com/pj_sekai/status/2126873785546489950)
+<br>
+#セカイの4コマ #レオニ
 
 ---
 
@@ -2202,13 +2263,13 @@
 
 **DATE**: 10/25（日） 17:01
 <br>
-[愛莉・雫の...](https://x.com/pj_sekai/status/2114265958982574354)
+[みのり・遥...](https://x.com/pj_sekai/status/2114265958667997486)
 
 ---
 
 **DATE**: 10/25（日） 17:01
 <br>
-[みのり・遥...](https://x.com/pj_sekai/status/2114265958667997486)
+[愛莉・雫の...](https://x.com/pj_sekai/status/2114265958982574354)
 
 ---
 
@@ -2902,13 +2963,13 @@
 
 **DATE**: 10/12（月） 12:15
 <br>
-[「Soun...](https://x.com/pj_sekai/status/2109483150518964287)
+[【今はただ...](https://x.com/pj_sekai/status/2109483152519626798)
 
 ---
 
 **DATE**: 10/12（月） 12:15
 <br>
-[【今はただ...](https://x.com/pj_sekai/status/2109483152519626798)
+[「Soun...](https://x.com/pj_sekai/status/2109483150518964287)
 
 ---
 
@@ -4314,81 +4375,7 @@
 <br>
 [初音ミク「...](https://x.com/pj_sekai/status/2093144981183844724)
 
----
-
-**DATE**: 08/28（金） 00:00
-<br>
-[🎤初音ミク...](https://x.com/pj_sekai/status/2092990531261395133)
-
----
-
-**DATE**: 08/27（木） 20:22
-<br>
-[『アンチサ...](https://x.com/pj_sekai/status/2092935686605398025)
-
----
-
-**DATE**: 08/27（木） 20:21
-<br>
-[ワールドリ...](https://x.com/pj_sekai/status/2092935598525051061)
-
----
-
-**DATE**: 08/27（木） 20:00 イベント「**Again And Again Ambition！**」 終了
-
----
-
-**DATE**: 08/27（木） 18:11
-<br>
-[『ペンタト...](https://x.com/pj_sekai/status/2092902739273810040)
-
----
-
-**DATE**: 08/27（木） 18:04
-<br>
-[🏮#プロセ...](https://x.com/pj_sekai/status/2092901060583334140)
-<br>
-#プロセカあやかし横丁の夏休み #ビビバス
-
----
-
-**DATE**: 08/27（木） 12:28
-<br>
-[先日投稿し...](https://x.com/pj_sekai/status/2092816582175306000)
-
----
-
-**DATE**: 08/27（木） 12:28
-<br>
-[🎊グッズ情...](https://x.com/pj_sekai/status/2092816371302510597)
-
----
-
-**DATE**: 08/27（木） 12:05
-<br>
-[8月28日...](https://x.com/pj_sekai/status/2092810590964388129)
-<br>
-#セカラジ
-
----
-
-**DATE**: 08/27（木） 12:00
-<br>
-[「プロジェ...](https://x.com/pj_sekai/status/2092809329871085955)
-<br>
-#セカイの4コマ #暁山瑞希誕生祭2026
-
 <script>
 let nowDt = new Date();
-let startDt0 = new Date(2026, 10, 30, 8, 30);
-let endDt0 = new Date(2026, 10, 30, 11, 30);
-if ((startDt0 < nowDt) && (nowDt < endDt0)){
-  document.getElementById('maint-ongoing-0').style.display = 'block';
-  document.getElementById('maint-0').style.display = 'block';
-}
-else if (nowDt < startDt0){
-  document.getElementById('maint-planned-0').style.display = 'block';
-  document.getElementById('maint-0').style.display = 'block';
-}
 </script>
 <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
