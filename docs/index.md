@@ -1,7 +1,7 @@
 
 ## プロセカX(旧Twitter) 投稿記録
 当サイトは非公式です。プロセカ運営とは関係がありません。
-### 最終更新：2026/11/30 21:45
+### 最終更新：2026/12/01 12:25
 
 
 ---
@@ -10,6 +10,22 @@
 <br>
 <blockquote class="twitter-tweet">
 <a href="https://twitter.com/pj_sekai/status/2116726928166064405"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/01（火） 12:03
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2127599360536084829"></a>
+</blockquote>
+
+---
+
+**DATE**: 11/30（月） 19:52
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2127355089102979451"></a>
 </blockquote>
 
 ---
@@ -42,19 +58,21 @@
 
 ---
 
+**DATE**: 11/30（月） 12:45
+<br>
+[「Back...](https://x.com/pj_sekai/status/2127247744264032556)
+
+---
+
 **DATE**: 11/30（月） 12:44
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2127247344911765510"></a>
-</blockquote>
+[【『熱』の...](https://x.com/pj_sekai/status/2127247344911765510)
 
 ---
 
 **DATE**: 11/30（月） 12:41
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2127246738616684691"></a>
-</blockquote>
+[【v7.1...](https://x.com/pj_sekai/status/2127246738616684691)
 
 ---
 
@@ -1659,13 +1677,13 @@
 
 **DATE**: 10/31（土） 12:14
 <br>
-[「Lit ...](https://x.com/pj_sekai/status/2116368059934089570)
+[【鍵を壊す...](https://x.com/pj_sekai/status/2116368062131880045)
 
 ---
 
 **DATE**: 10/31（土） 12:14
 <br>
-[【鍵を壊す...](https://x.com/pj_sekai/status/2116368062131880045)
+[「Lit ...](https://x.com/pj_sekai/status/2116368059934089570)
 
 ---
 
@@ -2961,25 +2979,25 @@
 
 **DATE**: 10/12（月） 12:16
 <br>
-[「Soun...](https://x.com/pj_sekai/status/2109483323798286336)
+[【先輩から...](https://x.com/pj_sekai/status/2109483326067372201)
 
 ---
 
 **DATE**: 10/12（月） 12:16
 <br>
-[【先輩から...](https://x.com/pj_sekai/status/2109483326067372201)
-
----
-
-**DATE**: 10/12（月） 12:15
-<br>
-[【今はただ...](https://x.com/pj_sekai/status/2109483152519626798)
+[「Soun...](https://x.com/pj_sekai/status/2109483323798286336)
 
 ---
 
 **DATE**: 10/12（月） 12:15
 <br>
 [「Soun...](https://x.com/pj_sekai/status/2109483150518964287)
+
+---
+
+**DATE**: 10/12（月） 12:15
+<br>
+[【今はただ...](https://x.com/pj_sekai/status/2109483152519626798)
 
 ---
 
@@ -4244,104 +4262,6 @@
 [プロセカ6...](https://x.com/pj_sekai/status/2100963063545630834)
 <br>
 #プロセカ6周年イラスト
-
----
-
-**DATE**: 09/14（月） 15:00 イベント「**Drive to Dream！**」 開始
-
----
-
-**DATE**: 09/12（土） 21:00 イベント「**After the Fire**」 終了
-
----
-
-**DATE**: 09/06（日） 15:00 イベント「**After the Fire**」 開始
-
----
-
-**DATE**: 09/04（金） 21:00 イベント「**Mix&Make Party Time!!**」 終了
-
----
-
-**DATE**: 08/29（土） 15:00 イベント「**Mix&Make Party Time!!**」 開始
-
----
-
-**DATE**: 08/28（金） 21:00
-<br>
-[9月11日...](https://x.com/pj_sekai/status/2093307624414740533)
-<br>
-#セカラジ
-
----
-
-**DATE**: 08/28（金） 19:02
-<br>
-[VOCAL...](https://x.com/pj_sekai/status/2093278017460269345)
-
----
-
-**DATE**: 08/28（金） 18:31
-<br>
-[『羽歌』F...](https://x.com/pj_sekai/status/2093270237626212377)
-<br>
-#ビビバス
-
----
-
-**DATE**: 08/28（金） 18:30
-<br>
-[🎨CLIP...](https://x.com/pj_sekai/status/2093269859480342959)
-<br>
-#プロセカの思い出MV
-
----
-
-**DATE**: 08/28（金） 18:21
-<br>
-[🏮#プロセ...](https://x.com/pj_sekai/status/2093267799976370681)
-<br>
-#プロセカあやかし横丁の夏休み #ワンダショ
-
----
-
-**DATE**: 08/28（金） 18:00
-<br>
-[『ペンタト...](https://x.com/pj_sekai/status/2093262324735807724)
-
----
-
-**DATE**: 08/28（金） 15:25
-<br>
-[明日、8月...](https://x.com/pj_sekai/status/2093223403352363476)
-
----
-
-**DATE**: 08/28（金） 15:24
-<br>
-[追加楽曲紹...](https://x.com/pj_sekai/status/2093223210749931881)
-<br>
-#マジカルミライ2026
-
----
-
-**DATE**: 08/28（金） 15:24
-<br>
-[本日15時...](https://x.com/pj_sekai/status/2093223165082456065)
-<br>
-#マジカルミライ2026
-
----
-
-**DATE**: 08/28（金） 13:49
-<br>
-[先日投稿し...](https://x.com/pj_sekai/status/2093199157905572237)
-
----
-
-**DATE**: 08/28（金） 13:47
-<br>
-[VOCAL...](https://x.com/pj_sekai/status/2093198802656297361)
 
 <script>
 let nowDt = new Date();
