@@ -1,7 +1,18 @@
 
 ## プロセカX(旧Twitter) 投稿記録
 当サイトは非公式です。プロセカ運営とは関係がありません。
-### 最終更新：2026/12/09 13:03
+### 最終更新：2026/12/10 00:48
+
+<div class="highlight" id="maint-ongoing-0" style="display: none;"><div class="gd">
+【メンテナンス実施中】
+</div></div>
+<div class="highlight" id="maint-planned-0" style="display: none;"><div class="gi">
+【メンテナンス予定あり】
+</div></div>
+<div id="maint-0" style="display: none;">
+12/11（金） 07:30 ～ 11:30
+　<a href="https://x.com/pj_sekai/status/2130596447905267945">公式ポスト</a>
+</div>
 
 
 ---
@@ -10,6 +21,26 @@
 <br>
 <blockquote class="twitter-tweet">
 <a href="https://twitter.com/pj_sekai/status/2127599050656747798"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/09（水） 22:10
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2130651398111174863"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/09（水） 21:00 イベント「**Spark the Pulse**」 終了
+
+---
+
+**DATE**: 12/09（水） 18:32
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2130596447905267945"></a>
 </blockquote>
 
 ---
@@ -40,17 +71,17 @@
 
 **DATE**: 12/06（日） 12:01
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2129410751509266591"></a>
-</blockquote>
+[👑総集編イ...](https://x.com/pj_sekai/status/2129410751509266591)
+<br>
+#類はいいぞ #ワンダショ
 
 ---
 
 **DATE**: 12/06（日） 12:00
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2129410501834903576"></a>
-</blockquote>
+[「プロジェ...](https://x.com/pj_sekai/status/2129410501834903576)
+<br>
+#セカイの4コマ #日野森雫誕生祭2026
 
 ---
 
@@ -134,7 +165,7 @@
 
 **DATE**: 12/01（火） 17:13
 <br>
-[NEWS内...](https://x.com/pj_sekai/status/2127677414679691669)
+[👗一緒につ...](https://x.com/pj_sekai/status/2127677412108571050)
 <br>
 #プロセカ衣装デザイン
 
@@ -142,7 +173,7 @@
 
 **DATE**: 12/01（火） 17:13
 <br>
-[👗一緒につ...](https://x.com/pj_sekai/status/2127677412108571050)
+[NEWS内...](https://x.com/pj_sekai/status/2127677414679691669)
 <br>
 #プロセカ衣装デザイン
 
@@ -946,13 +977,13 @@
 
 **DATE**: 11/24（火） 18:01
 <br>
-[11月25...](https://x.com/pj_sekai/status/2125152694004482464)
+[フレームは...](https://x.com/pj_sekai/status/2125152694319174113)
 
 ---
 
 **DATE**: 11/24（火） 18:01
 <br>
-[フレームは...](https://x.com/pj_sekai/status/2125152694319174113)
+[11月25...](https://x.com/pj_sekai/status/2125152694004482464)
 
 ---
 
@@ -2487,13 +2518,13 @@
 
 **DATE**: 10/25（日） 17:01
 <br>
-[みのり・遥...](https://x.com/pj_sekai/status/2114265958667997486)
+[愛莉・雫の...](https://x.com/pj_sekai/status/2114265958982574354)
 
 ---
 
 **DATE**: 10/25（日） 17:01
 <br>
-[愛莉・雫の...](https://x.com/pj_sekai/status/2114265958982574354)
+[みのり・遥...](https://x.com/pj_sekai/status/2114265958667997486)
 
 ---
 
@@ -4461,5 +4492,15 @@
 
 <script>
 let nowDt = new Date();
+let startDt0 = new Date(2026, 11, 11, 7, 30);
+let endDt0 = new Date(2026, 11, 11, 11, 30);
+if ((startDt0 < nowDt) && (nowDt < endDt0)){
+  document.getElementById('maint-ongoing-0').style.display = 'block';
+  document.getElementById('maint-0').style.display = 'block';
+}
+else if (nowDt < startDt0){
+  document.getElementById('maint-planned-0').style.display = 'block';
+  document.getElementById('maint-0').style.display = 'block';
+}
 </script>
 <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
