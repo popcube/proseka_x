@@ -1,7 +1,7 @@
 
 ## プロセカX(旧Twitter) 投稿記録
 当サイトは非公式です。プロセカ運営とは関係がありません。
-### 最終更新：2026/12/10 00:48
+### 最終更新：2026/12/10 15:01
 
 <div class="highlight" id="maint-ongoing-0" style="display: none;"><div class="gd">
 【メンテナンス実施中】
@@ -25,10 +25,34 @@
 
 ---
 
+**DATE**: 12/10（木） 12:00
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2130860071836139853"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/09（水） 22:11
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2130651601211949499"></a>
+</blockquote>
+
+---
+
 **DATE**: 12/09（水） 22:10
 <br>
 <blockquote class="twitter-tweet">
 <a href="https://twitter.com/pj_sekai/status/2130651398111174863"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/09（水） 21:00
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2130633574110187820"></a>
 </blockquote>
 
 ---
@@ -47,25 +71,23 @@
 
 **DATE**: 12/09（水） 12:00
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2130497677347676660"></a>
-</blockquote>
+[💫総集編イ...](https://x.com/pj_sekai/status/2130497677347676660)
+<br>
+#咲希はいいぞ #レオニ
 
 ---
 
 **DATE**: 12/08（火） 13:00
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2130150377265750488"></a>
-</blockquote>
+[💫総集編イ...](https://x.com/pj_sekai/status/2130150377265750488)
+<br>
+#一歌はいいぞ #レオニ
 
 ---
 
 **DATE**: 12/08（火） 12:19
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2130140257341595829"></a>
-</blockquote>
+[【お知らせ...](https://x.com/pj_sekai/status/2130140257341595829)
 
 ---
 
@@ -165,7 +187,7 @@
 
 **DATE**: 12/01（火） 17:13
 <br>
-[👗一緒につ...](https://x.com/pj_sekai/status/2127677412108571050)
+[NEWS内...](https://x.com/pj_sekai/status/2127677414679691669)
 <br>
 #プロセカ衣装デザイン
 
@@ -173,7 +195,7 @@
 
 **DATE**: 12/01（火） 17:13
 <br>
-[NEWS内...](https://x.com/pj_sekai/status/2127677414679691669)
+[👗一緒につ...](https://x.com/pj_sekai/status/2127677412108571050)
 <br>
 #プロセカ衣装デザイン
 
@@ -261,13 +283,13 @@
 
 **DATE**: 11/30（月） 12:45
 <br>
-[【集中でき...](https://x.com/pj_sekai/status/2127247746277195982)
+[「Back...](https://x.com/pj_sekai/status/2127247744264032556)
 
 ---
 
 **DATE**: 11/30（月） 12:45
 <br>
-[「Back...](https://x.com/pj_sekai/status/2127247744264032556)
+[【集中でき...](https://x.com/pj_sekai/status/2127247746277195982)
 
 ---
 
@@ -3206,13 +3228,13 @@
 
 **DATE**: 10/12（月） 12:16
 <br>
-[「Soun...](https://x.com/pj_sekai/status/2109483323798286336)
+[【先輩から...](https://x.com/pj_sekai/status/2109483326067372201)
 
 ---
 
 **DATE**: 10/12（月） 12:16
 <br>
-[【先輩から...](https://x.com/pj_sekai/status/2109483326067372201)
+[「Soun...](https://x.com/pj_sekai/status/2109483323798286336)
 
 ---
 
