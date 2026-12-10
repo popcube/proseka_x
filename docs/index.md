@@ -1,7 +1,7 @@
 
 ## プロセカX(旧Twitter) 投稿記録
 当サイトは非公式です。プロセカ運営とは関係がありません。
-### 最終更新：2026/12/10 15:01
+### 最終更新：2026/12/10 17:08
 
 <div class="highlight" id="maint-ongoing-0" style="display: none;"><div class="gd">
 【メンテナンス実施中】
@@ -74,6 +74,12 @@
 [💫総集編イ...](https://x.com/pj_sekai/status/2130497677347676660)
 <br>
 #咲希はいいぞ #レオニ
+
+---
+
+**DATE**: 12/08（火） 18:11
+<br>
+[【重要なお...](https://x.com/pj_sekai/status/2130228703909269937)
 
 ---
 
@@ -999,13 +1005,13 @@
 
 **DATE**: 11/24（火） 18:01
 <br>
-[フレームは...](https://x.com/pj_sekai/status/2125152694319174113)
+[11月25...](https://x.com/pj_sekai/status/2125152694004482464)
 
 ---
 
 **DATE**: 11/24（火） 18:01
 <br>
-[11月25...](https://x.com/pj_sekai/status/2125152694004482464)
+[フレームは...](https://x.com/pj_sekai/status/2125152694319174113)
 
 ---
 
@@ -1926,13 +1932,13 @@
 
 **DATE**: 10/31（土） 12:14
 <br>
-[【鍵を壊す...](https://x.com/pj_sekai/status/2116368062131880045)
+[「Lit ...](https://x.com/pj_sekai/status/2116368059934089570)
 
 ---
 
 **DATE**: 10/31（土） 12:14
 <br>
-[「Lit ...](https://x.com/pj_sekai/status/2116368059934089570)
+[【鍵を壊す...](https://x.com/pj_sekai/status/2116368062131880045)
 
 ---
 
@@ -3240,13 +3246,13 @@
 
 **DATE**: 10/12（月） 12:15
 <br>
-[【今はただ...](https://x.com/pj_sekai/status/2109483152519626798)
+[「Soun...](https://x.com/pj_sekai/status/2109483150518964287)
 
 ---
 
 **DATE**: 10/12（月） 12:15
 <br>
-[「Soun...](https://x.com/pj_sekai/status/2109483150518964287)
+[【今はただ...](https://x.com/pj_sekai/status/2109483152519626798)
 
 ---
 
