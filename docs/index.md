@@ -1,18 +1,7 @@
 
 ## プロセカX(旧Twitter) 投稿記録
 当サイトは非公式です。プロセカ運営とは関係がありません。
-### 最終更新：2026/12/10 17:08
-
-<div class="highlight" id="maint-ongoing-0" style="display: none;"><div class="gd">
-【メンテナンス実施中】
-</div></div>
-<div class="highlight" id="maint-planned-0" style="display: none;"><div class="gi">
-【メンテナンス予定あり】
-</div></div>
-<div id="maint-0" style="display: none;">
-12/11（金） 07:30 ～ 11:30
-　<a href="https://x.com/pj_sekai/status/2130596447905267945">公式ポスト</a>
-</div>
+### 最終更新：2026/12/11 18:38
 
 
 ---
@@ -25,35 +14,101 @@
 
 ---
 
-**DATE**: 12/10（木） 12:00
+**DATE**: 12/11（金） 15:13
 <br>
 <blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2130860071836139853"></a>
+<a href="https://twitter.com/pj_sekai/status/2131271013799530839"></a>
 </blockquote>
+
+---
+
+**DATE**: 12/11（金） 15:11
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2131270606041788570"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/11（金） 15:10
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2131270352055779532"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/11（金） 15:00 イベント「**Grotesque in the Mirror**」 開始
+
+---
+
+**DATE**: 12/11（金） 12:30
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2131229991442510020"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/11（金） 12:04
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2131223542935257413"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/11（金） 12:04
+<br>
+[「無極の業...](https://x.com/pj_sekai/status/2131223540544442492)
+
+---
+
+**DATE**: 12/11（金） 12:04
+<br>
+[【発声練習...](https://x.com/pj_sekai/status/2131223456046030879)
+
+---
+
+**DATE**: 12/11（金） 12:04
+<br>
+[「無極の業...](https://x.com/pj_sekai/status/2131223453747593230)
+
+---
+
+**DATE**: 12/11（金） 12:03
+<br>
+[【抗えない...](https://x.com/pj_sekai/status/2131223346021097725)
+
+---
+
+**DATE**: 12/10（木） 12:00
+<br>
+[💫総集編イ...](https://x.com/pj_sekai/status/2130860071836139853)
+<br>
+#穂波はいいぞ #レオニ
 
 ---
 
 **DATE**: 12/09（水） 22:11
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2130651601211949499"></a>
-</blockquote>
+[『PERF...](https://x.com/pj_sekai/status/2130651601211949499)
+<br>
+#ビビバス
 
 ---
 
 **DATE**: 12/09（水） 22:10
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2130651398111174863"></a>
-</blockquote>
+[💿Vivi...](https://x.com/pj_sekai/status/2130651398111174863)
+<br>
+#ビビバス
 
 ---
 
 **DATE**: 12/09（水） 21:00
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2130633574110187820"></a>
-</blockquote>
+[本日22時...](https://x.com/pj_sekai/status/2130633574110187820)
 
 ---
 
@@ -63,9 +118,7 @@
 
 **DATE**: 12/09（水） 18:32
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2130596447905267945"></a>
-</blockquote>
+[【メンテナ...](https://x.com/pj_sekai/status/2130596447905267945)
 
 ---
 
@@ -261,13 +314,13 @@
 
 **DATE**: 11/30（月） 19:41
 <br>
-[【v7.1...](https://x.com/pj_sekai/status/2127352427435475257)
+[【v7.1...](https://x.com/pj_sekai/status/2127352425648656547)
 
 ---
 
 **DATE**: 11/30（月） 19:41
 <br>
-[【v7.1...](https://x.com/pj_sekai/status/2127352425648656547)
+[【v7.1...](https://x.com/pj_sekai/status/2127352427435475257)
 
 ---
 
@@ -289,13 +342,13 @@
 
 **DATE**: 11/30（月） 12:45
 <br>
-[「Back...](https://x.com/pj_sekai/status/2127247744264032556)
+[【集中でき...](https://x.com/pj_sekai/status/2127247746277195982)
 
 ---
 
 **DATE**: 11/30（月） 12:45
 <br>
-[【集中でき...](https://x.com/pj_sekai/status/2127247746277195982)
+[「Back...](https://x.com/pj_sekai/status/2127247744264032556)
 
 ---
 
@@ -1932,13 +1985,13 @@
 
 **DATE**: 10/31（土） 12:14
 <br>
-[「Lit ...](https://x.com/pj_sekai/status/2116368059934089570)
+[【鍵を壊す...](https://x.com/pj_sekai/status/2116368062131880045)
 
 ---
 
 **DATE**: 10/31（土） 12:14
 <br>
-[【鍵を壊す...](https://x.com/pj_sekai/status/2116368062131880045)
+[「Lit ...](https://x.com/pj_sekai/status/2116368059934089570)
 
 ---
 
@@ -4520,15 +4573,5 @@
 
 <script>
 let nowDt = new Date();
-let startDt0 = new Date(2026, 11, 11, 7, 30);
-let endDt0 = new Date(2026, 11, 11, 11, 30);
-if ((startDt0 < nowDt) && (nowDt < endDt0)){
-  document.getElementById('maint-ongoing-0').style.display = 'block';
-  document.getElementById('maint-0').style.display = 'block';
-}
-else if (nowDt < startDt0){
-  document.getElementById('maint-planned-0').style.display = 'block';
-  document.getElementById('maint-0').style.display = 'block';
-}
 </script>
 <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
