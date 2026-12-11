@@ -1,7 +1,7 @@
 
 ## プロセカX(旧Twitter) 投稿記録
 当サイトは非公式です。プロセカ運営とは関係がありません。
-### 最終更新：2026/12/11 18:38
+### 最終更新：2026/12/11 18:54
 
 
 ---
@@ -10,6 +10,14 @@
 <br>
 <blockquote class="twitter-tweet">
 <a href="https://twitter.com/pj_sekai/status/2127599050656747798"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/11（金） 15:13
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2131271091880599873"></a>
 </blockquote>
 
 ---
@@ -52,9 +60,7 @@
 
 **DATE**: 12/11（金） 12:04
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2131223542935257413"></a>
-</blockquote>
+[【寄り添う...](https://x.com/pj_sekai/status/2131223542935257413)
 
 ---
 
@@ -79,6 +85,12 @@
 **DATE**: 12/11（金） 12:03
 <br>
 [【抗えない...](https://x.com/pj_sekai/status/2131223346021097725)
+
+---
+
+**DATE**: 12/11（金） 12:03
+<br>
+[「無極の業...](https://x.com/pj_sekai/status/2131223343588315616)
 
 ---
 
@@ -2599,13 +2611,13 @@
 
 **DATE**: 10/25（日） 17:01
 <br>
-[愛莉・雫の...](https://x.com/pj_sekai/status/2114265958982574354)
+[みのり・遥...](https://x.com/pj_sekai/status/2114265958667997486)
 
 ---
 
 **DATE**: 10/25（日） 17:01
 <br>
-[みのり・遥...](https://x.com/pj_sekai/status/2114265958667997486)
+[愛莉・雫の...](https://x.com/pj_sekai/status/2114265958982574354)
 
 ---
 
