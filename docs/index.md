@@ -1,7 +1,7 @@
 
 ## プロセカX(旧Twitter) 投稿記録
 当サイトは非公式です。プロセカ運営とは関係がありません。
-### 最終更新：2026/12/18 18:01
+### 最終更新：2026/12/19 00:44
 
 
 ---
@@ -10,6 +10,14 @@
 <br>
 <blockquote class="twitter-tweet">
 <a href="https://twitter.com/pj_sekai/status/2127599050656747798"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/18（金） 20:00
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2133879953846604045"></a>
 </blockquote>
 
 ---
@@ -38,19 +46,23 @@
 
 ---
 
-**DATE**: 12/18（金） 11:43
+**DATE**: 12/18（金） 12:05
 <br>
 <blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2133755125147799656"></a>
+<a href="https://twitter.com/pj_sekai/status/2133760581849219422"></a>
 </blockquote>
+
+---
+
+**DATE**: 12/18（金） 11:43
+<br>
+[マイセカイ...](https://x.com/pj_sekai/status/2133755125147799656)
 
 ---
 
 **DATE**: 12/18（金） 11:40
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2133754287973118181"></a>
-</blockquote>
+[下記楽曲の...](https://x.com/pj_sekai/status/2133754287973118181)
 
 ---
 
