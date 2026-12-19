@@ -1,7 +1,7 @@
 
 ## プロセカX(旧Twitter) 投稿記録
 当サイトは非公式です。プロセカ運営とは関係がありません。
-### 最終更新：2026/12/19 17:49
+### 最終更新：2026/12/19 23:50
 
 
 ---
@@ -10,6 +10,34 @@
 <br>
 <blockquote class="twitter-tweet">
 <a href="https://twitter.com/pj_sekai/status/2127599050656747798"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/19（土） 21:02
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2134257956640391511"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/19（土） 21:00
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2134257451239354572"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/19（土） 21:00 イベント「**Grotesque in the Mirror**」 終了
+
+---
+
+**DATE**: 12/19（土） 19:24
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2134233294816608340"></a>
 </blockquote>
 
 ---
@@ -32,25 +60,23 @@
 
 **DATE**: 12/19（土） 13:01
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2134137131908149276"></a>
-</blockquote>
+[#コネクト...](https://x.com/pj_sekai/status/2134137131908149276)
+<br>
+#コネクトライブ #コネクトライブ
 
 ---
 
 **DATE**: 12/19（土） 12:04
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2134122548803891489"></a>
-</blockquote>
+[本日12時...](https://x.com/pj_sekai/status/2134122548803891489)
 
 ---
 
 **DATE**: 12/19（土） 12:02
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2134122170557370517"></a>
-</blockquote>
+[#コネクト...](https://x.com/pj_sekai/status/2134122170557370517)
+<br>
+#コネクトライブ
 
 ---
 
@@ -272,13 +298,13 @@
 
 **DATE**: 12/11（金） 12:04
 <br>
-[「無極の業...](https://x.com/pj_sekai/status/2131223453747593230)
+[【発声練習...](https://x.com/pj_sekai/status/2131223456046030879)
 
 ---
 
 **DATE**: 12/11（金） 12:04
 <br>
-[【発声練習...](https://x.com/pj_sekai/status/2131223456046030879)
+[「無極の業...](https://x.com/pj_sekai/status/2131223453747593230)
 
 ---
 
@@ -544,13 +570,13 @@
 
 **DATE**: 11/30（月） 19:41
 <br>
-[【v7.1...](https://x.com/pj_sekai/status/2127352425648656547)
+[【v7.1...](https://x.com/pj_sekai/status/2127352427435475257)
 
 ---
 
 **DATE**: 11/30（月） 19:41
 <br>
-[【v7.1...](https://x.com/pj_sekai/status/2127352427435475257)
+[【v7.1...](https://x.com/pj_sekai/status/2127352425648656547)
 
 ---
 
@@ -1288,13 +1314,13 @@
 
 **DATE**: 11/24（火） 18:01
 <br>
-[11月25...](https://x.com/pj_sekai/status/2125152694004482464)
+[フレームは...](https://x.com/pj_sekai/status/2125152694319174113)
 
 ---
 
 **DATE**: 11/24（火） 18:01
 <br>
-[フレームは...](https://x.com/pj_sekai/status/2125152694319174113)
+[11月25...](https://x.com/pj_sekai/status/2125152694004482464)
 
 ---
 
@@ -1882,13 +1908,13 @@
 
 **DATE**: 11/11（水） 12:06
 <br>
-[「Capt...](https://x.com/pj_sekai/status/2120352555448643944)
+[【きらめく...](https://x.com/pj_sekai/status/2120352557193470160)
 
 ---
 
 **DATE**: 11/11（水） 12:06
 <br>
-[【きらめく...](https://x.com/pj_sekai/status/2120352557193470160)
+[「Capt...](https://x.com/pj_sekai/status/2120352555448643944)
 
 ---
 
@@ -2215,13 +2241,13 @@
 
 **DATE**: 10/31（土） 12:14
 <br>
-[【鍵を壊す...](https://x.com/pj_sekai/status/2116368062131880045)
+[「Lit ...](https://x.com/pj_sekai/status/2116368059934089570)
 
 ---
 
 **DATE**: 10/31（土） 12:14
 <br>
-[「Lit ...](https://x.com/pj_sekai/status/2116368059934089570)
+[【鍵を壊す...](https://x.com/pj_sekai/status/2116368062131880045)
 
 ---
 
@@ -2829,13 +2855,13 @@
 
 **DATE**: 10/25（日） 17:01
 <br>
-[みのり・遥...](https://x.com/pj_sekai/status/2114265958667997486)
+[愛莉・雫の...](https://x.com/pj_sekai/status/2114265958982574354)
 
 ---
 
 **DATE**: 10/25（日） 17:01
 <br>
-[愛莉・雫の...](https://x.com/pj_sekai/status/2114265958982574354)
+[みのり・遥...](https://x.com/pj_sekai/status/2114265958667997486)
 
 ---
 
@@ -3529,13 +3555,13 @@
 
 **DATE**: 10/12（月） 12:15
 <br>
-[【今はただ...](https://x.com/pj_sekai/status/2109483152519626798)
+[「Soun...](https://x.com/pj_sekai/status/2109483150518964287)
 
 ---
 
 **DATE**: 10/12（月） 12:15
 <br>
-[「Soun...](https://x.com/pj_sekai/status/2109483150518964287)
+[【今はただ...](https://x.com/pj_sekai/status/2109483152519626798)
 
 ---
 
