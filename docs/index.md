@@ -1,7 +1,7 @@
 
 ## プロセカX(旧Twitter) 投稿記録
 当サイトは非公式です。プロセカ運営とは関係がありません。
-### 最終更新：2026/12/19 23:50
+### 最終更新：2026/12/20 03:58
 
 
 ---
@@ -34,6 +34,22 @@
 
 ---
 
+**DATE**: 12/19（土） 20:52
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2134255480809930975"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/19（土） 20:31
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2134250156568821899"></a>
+</blockquote>
+
+---
+
 **DATE**: 12/19（土） 19:24
 <br>
 <blockquote class="twitter-tweet">
@@ -44,17 +60,17 @@
 
 **DATE**: 12/19（土） 17:03
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2134197919125279225"></a>
-</blockquote>
+[#コネクト...](https://x.com/pj_sekai/status/2134197919125279225)
+<br>
+#コネクトライブ
 
 ---
 
 **DATE**: 12/19（土） 14:25
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2134158263944114266"></a>
-</blockquote>
+[#コネクト...](https://x.com/pj_sekai/status/2134158263944114266)
+<br>
+#コネクトライブ #コネクトライブ
 
 ---
 
@@ -570,13 +586,13 @@
 
 **DATE**: 11/30（月） 19:41
 <br>
-[【v7.1...](https://x.com/pj_sekai/status/2127352427435475257)
+[【v7.1...](https://x.com/pj_sekai/status/2127352425648656547)
 
 ---
 
 **DATE**: 11/30（月） 19:41
 <br>
-[【v7.1...](https://x.com/pj_sekai/status/2127352425648656547)
+[【v7.1...](https://x.com/pj_sekai/status/2127352427435475257)
 
 ---
 
@@ -1314,13 +1330,13 @@
 
 **DATE**: 11/24（火） 18:01
 <br>
-[フレームは...](https://x.com/pj_sekai/status/2125152694319174113)
+[11月25...](https://x.com/pj_sekai/status/2125152694004482464)
 
 ---
 
 **DATE**: 11/24（火） 18:01
 <br>
-[11月25...](https://x.com/pj_sekai/status/2125152694004482464)
+[フレームは...](https://x.com/pj_sekai/status/2125152694319174113)
 
 ---
 
@@ -2241,13 +2257,13 @@
 
 **DATE**: 10/31（土） 12:14
 <br>
-[「Lit ...](https://x.com/pj_sekai/status/2116368059934089570)
+[【鍵を壊す...](https://x.com/pj_sekai/status/2116368062131880045)
 
 ---
 
 **DATE**: 10/31（土） 12:14
 <br>
-[【鍵を壊す...](https://x.com/pj_sekai/status/2116368062131880045)
+[「Lit ...](https://x.com/pj_sekai/status/2116368059934089570)
 
 ---
 
