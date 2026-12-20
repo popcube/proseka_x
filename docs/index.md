@@ -1,7 +1,7 @@
 
 ## プロセカX(旧Twitter) 投稿記録
 当サイトは非公式です。プロセカ運営とは関係がありません。
-### 最終更新：2026/12/20 17:55
+### 最終更新：2026/12/21 00:00
 
 
 ---
@@ -10,6 +10,38 @@
 <br>
 <blockquote class="twitter-tweet">
 <a href="https://twitter.com/pj_sekai/status/2127599050656747798"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/20（日） 21:51
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2134632896199885206"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/20（日） 21:40
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2134629893828985126"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/20（日） 18:31
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2134582328965898704"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/20（日） 18:30
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2134582079224729932"></a>
 </blockquote>
 
 ---
@@ -24,33 +56,31 @@
 
 **DATE**: 12/20（日） 13:00
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2134499142697369875"></a>
-</blockquote>
+[#コネクト...](https://x.com/pj_sekai/status/2134499142697369875)
+<br>
+#コネクトライブ #コネクトライブ
 
 ---
 
 **DATE**: 12/20（日） 12:05
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2134485217670991979"></a>
-</blockquote>
+[#コネクト...](https://x.com/pj_sekai/status/2134485217670991979)
+<br>
+#コネクトライブ
 
 ---
 
 **DATE**: 12/20（日） 12:04
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2134485117360115763"></a>
-</blockquote>
+[#コネクト...](https://x.com/pj_sekai/status/2134485117360115763)
+<br>
+#コネクトライブ
 
 ---
 
 **DATE**: 12/19（土） 21:37
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2134266965997007294"></a>
-</blockquote>
+[👑ワンダー...](https://x.com/pj_sekai/status/2134266965997007294)
 
 ---
 
@@ -2925,13 +2955,13 @@
 
 **DATE**: 10/25（日） 17:01
 <br>
-[愛莉・雫の...](https://x.com/pj_sekai/status/2114265958982574354)
+[みのり・遥...](https://x.com/pj_sekai/status/2114265958667997486)
 
 ---
 
 **DATE**: 10/25（日） 17:01
 <br>
-[みのり・遥...](https://x.com/pj_sekai/status/2114265958667997486)
+[愛莉・雫の...](https://x.com/pj_sekai/status/2114265958982574354)
 
 ---
 
@@ -3625,13 +3655,13 @@
 
 **DATE**: 10/12（月） 12:15
 <br>
-[「Soun...](https://x.com/pj_sekai/status/2109483150518964287)
+[【今はただ...](https://x.com/pj_sekai/status/2109483152519626798)
 
 ---
 
 **DATE**: 10/12（月） 12:15
 <br>
-[【今はただ...](https://x.com/pj_sekai/status/2109483152519626798)
+[「Soun...](https://x.com/pj_sekai/status/2109483150518964287)
 
 ---
 
