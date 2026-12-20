@@ -1,7 +1,7 @@
 
 ## プロセカX(旧Twitter) 投稿記録
 当サイトは非公式です。プロセカ運営とは関係がありません。
-### 最終更新：2026/12/21 00:00
+### 最終更新：2026/12/21 04:09
 
 
 ---
@@ -30,6 +30,22 @@
 
 ---
 
+**DATE**: 12/20（日） 20:56
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2134618838717383128"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/20（日） 19:30
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2134597417429549419"></a>
+</blockquote>
+
+---
+
 **DATE**: 12/20（日） 18:31
 <br>
 <blockquote class="twitter-tweet">
@@ -40,17 +56,23 @@
 
 **DATE**: 12/20（日） 18:30
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2134582079224729932"></a>
-</blockquote>
+[12月21...](https://x.com/pj_sekai/status/2134582079224729932)
+<br>
+#奏はいいぞ #まふゆはいいぞ #絵名はいいぞ #瑞希はいいぞ #ニーゴはいいぞ
+
+---
+
+**DATE**: 12/20（日） 18:00
+<br>
+[#コネクト...](https://x.com/pj_sekai/status/2134574728996430308)
+<br>
+#コネクトライブ #コネクトライブ
 
 ---
 
 **DATE**: 12/20（日） 15:05
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2134530665253421259"></a>
-</blockquote>
+[明日、12...](https://x.com/pj_sekai/status/2134530665253421259)
 
 ---
 
@@ -3643,25 +3665,25 @@
 
 **DATE**: 10/12（月） 12:16
 <br>
-[【先輩から...](https://x.com/pj_sekai/status/2109483326067372201)
+[「Soun...](https://x.com/pj_sekai/status/2109483323798286336)
 
 ---
 
 **DATE**: 10/12（月） 12:16
 <br>
-[「Soun...](https://x.com/pj_sekai/status/2109483323798286336)
-
----
-
-**DATE**: 10/12（月） 12:15
-<br>
-[【今はただ...](https://x.com/pj_sekai/status/2109483152519626798)
+[【先輩から...](https://x.com/pj_sekai/status/2109483326067372201)
 
 ---
 
 **DATE**: 10/12（月） 12:15
 <br>
 [「Soun...](https://x.com/pj_sekai/status/2109483150518964287)
+
+---
+
+**DATE**: 10/12（月） 12:15
+<br>
+[【今はただ...](https://x.com/pj_sekai/status/2109483152519626798)
 
 ---
 
