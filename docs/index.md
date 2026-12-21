@@ -1,7 +1,7 @@
 
 ## プロセカX(旧Twitter) 投稿記録
 当サイトは非公式です。プロセカ運営とは関係がありません。
-### 最終更新：2026/12/21 12:09
+### 最終更新：2026/12/21 18:58
 
 
 ---
@@ -14,43 +14,81 @@
 
 ---
 
-**DATE**: 12/21（月） 12:04
+**DATE**: 12/21（月） 17:01
 <br>
 <blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2134847557985783941"></a>
+<a href="https://twitter.com/pj_sekai/status/2134922066881397224"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/21（月） 16:00
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2134906715879739740"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/21（月） 15:09
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2134894054429339937"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/21（月） 15:08
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2134893879333974419"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/21（月） 12:09
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2134848600522068186"></a>
 </blockquote>
 
 ---
 
 **DATE**: 12/21（月） 12:04
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2134847361021366374"></a>
-</blockquote>
+[🎧総集編イ...](https://x.com/pj_sekai/status/2134847557985783941)
+<br>
+#ニーゴ
+
+---
+
+**DATE**: 12/21（月） 12:04
+<br>
+[🎧総集編イ...](https://x.com/pj_sekai/status/2134847361021366374)
+<br>
+#ニーゴ
 
 ---
 
 **DATE**: 12/20（日） 21:51
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2134632896199885206"></a>
-</blockquote>
+[先ほど投稿...](https://x.com/pj_sekai/status/2134632896199885206)
 
 ---
 
 **DATE**: 12/20（日） 21:40
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2134629893828985126"></a>
-</blockquote>
+[#コネクト...](https://x.com/pj_sekai/status/2134629893828985126)
+<br>
+#コネクトライブ
 
 ---
 
 **DATE**: 12/20（日） 20:56
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2134618838717383128"></a>
-</blockquote>
+[#コネクト...](https://x.com/pj_sekai/status/2134618838717383128)
+<br>
+#コネクトライブ #コネクトライブ
 
 ---
 
@@ -3740,7 +3778,7 @@
 
 ---
 
-**DATE**: 10/10（土） 21:00 イベント「**Side by Side, Our ways！**」 終了
+**DATE**: 10/10（土） 21:00 イベント「**Side by Side, Our Ways！**」 終了
 
 ---
 
@@ -4269,7 +4307,7 @@
 
 ---
 
-**DATE**: 09/30（水） 15:00 イベント「**Side by Side, Our ways！**」 開始
+**DATE**: 09/30（水） 15:00 イベント「**Side by Side, Our Ways！**」 開始
 
 ---
 
