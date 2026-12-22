@@ -1,7 +1,7 @@
 
 ## プロセカX(旧Twitter) 投稿記録
 当サイトは非公式です。プロセカ運営とは関係がありません。
-### 最終更新：2026/12/22 18:44
+### 最終更新：2026/12/23 02:16
 
 
 ---
@@ -10,6 +10,38 @@
 <br>
 <blockquote class="twitter-tweet">
 <a href="https://twitter.com/pj_sekai/status/2127599050656747798"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/23（水） 00:00
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2135389914220953662"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/22（火） 20:00
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2135329514787872815"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/22（火） 18:30
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2135306858382409842"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/22（火） 18:00
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2135299318328541516"></a>
 </blockquote>
 
 ---
@@ -24,33 +56,31 @@
 
 **DATE**: 12/22（火） 15:04
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2135255113606566063"></a>
-</blockquote>
+[🎤鏡音リン...](https://x.com/pj_sekai/status/2135255113606566063)
 
 ---
 
 **DATE**: 12/22（火） 14:00
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2135238911878197738"></a>
-</blockquote>
+[🎧総集編イ...](https://x.com/pj_sekai/status/2135238911878197738)
+<br>
+#セカイの4コマ #ニーゴ
 
 ---
 
 **DATE**: 12/22（火） 13:00
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2135223807799603675"></a>
-</blockquote>
+[🎧総集編イ...](https://x.com/pj_sekai/status/2135223807799603675)
+<br>
+#セカイの4コマ #ニーゴ
 
 ---
 
 **DATE**: 12/22（火） 12:12
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2135211903622537403"></a>
-</blockquote>
+[🎧総集編イ...](https://x.com/pj_sekai/status/2135211903622537403)
+<br>
+#セカイの4コマ #ニーゴ
 
 ---
 
@@ -1610,13 +1640,13 @@
 
 **DATE**: 11/24（火） 18:01
 <br>
-[11月25...](https://x.com/pj_sekai/status/2125152694004482464)
+[フレームは...](https://x.com/pj_sekai/status/2125152694319174113)
 
 ---
 
 **DATE**: 11/24（火） 18:01
 <br>
-[フレームは...](https://x.com/pj_sekai/status/2125152694319174113)
+[11月25...](https://x.com/pj_sekai/status/2125152694004482464)
 
 ---
 
@@ -3839,25 +3869,25 @@
 
 **DATE**: 10/12（月） 12:16
 <br>
-[【先輩から...](https://x.com/pj_sekai/status/2109483326067372201)
+[「Soun...](https://x.com/pj_sekai/status/2109483323798286336)
 
 ---
 
 **DATE**: 10/12（月） 12:16
 <br>
-[「Soun...](https://x.com/pj_sekai/status/2109483323798286336)
-
----
-
-**DATE**: 10/12（月） 12:15
-<br>
-[【今はただ...](https://x.com/pj_sekai/status/2109483152519626798)
+[【先輩から...](https://x.com/pj_sekai/status/2109483326067372201)
 
 ---
 
 **DATE**: 10/12（月） 12:15
 <br>
 [「Soun...](https://x.com/pj_sekai/status/2109483150518964287)
+
+---
+
+**DATE**: 10/12（月） 12:15
+<br>
+[【今はただ...](https://x.com/pj_sekai/status/2109483152519626798)
 
 ---
 
@@ -5108,12 +5138,6 @@
 [プロセカ6...](https://x.com/pj_sekai/status/2101325444482322856)
 <br>
 #プロセカ6周年イラスト
-
----
-
-**DATE**: 09/19（土） 15:07
-<br>
-[本日15時...](https://x.com/pj_sekai/status/2101191307435934080)
 
 <script>
 let nowDt = new Date();
