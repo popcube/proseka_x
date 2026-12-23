@@ -1,7 +1,7 @@
 
 ## プロセカX(旧Twitter) 投稿記録
 当サイトは非公式です。プロセカ運営とは関係がありません。
-### 最終更新：2026/12/23 18:26
+### 最終更新：2026/12/24 01:48
 
 
 ---
@@ -14,43 +14,119 @@
 
 ---
 
-**DATE**: 12/23（水） 16:00
+**DATE**: 12/23（水） 21:14
 <br>
 <blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2135631491430224242"></a>
+<a href="https://twitter.com/pj_sekai/status/2135710684474388716"></a>
 </blockquote>
+
+---
+
+**DATE**: 12/23（水） 21:13
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2135710462834790550"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/23（水） 21:05
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2135708486902452596"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/23（水） 21:02
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2135707616127111224"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/23（水） 20:39
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2135701856903197121"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/23（水） 20:39
+<br>
+[㊗️202...](https://x.com/pj_sekai/status/2135701719845892209)
+<br>
+#プロセカ放送局
+
+---
+
+**DATE**: 12/23（水） 20:38
+<br>
+[㊗️202...](https://x.com/pj_sekai/status/2135701614183010587)
+<br>
+#プロセカ放送局
+
+---
+
+**DATE**: 12/23（水） 20:33
+<br>
+[🎧ワールド...](https://x.com/pj_sekai/status/2135700232575111426)
+<br>
+#プロセカ放送局
+
+---
+
+**DATE**: 12/23（水） 20:06
+<br>
+[🎊一緒につ...](https://x.com/pj_sekai/status/2135693565728850221)
+<br>
+#プロセカ放送局
+
+---
+
+**DATE**: 12/23（水） 19:00
+<br>
+[🎧総集編イ...](https://x.com/pj_sekai/status/2135676801322283054)
+<br>
+#ニーゴ
+
+---
+
+**DATE**: 12/23（水） 16:00
+<br>
+[🎧総集編イ...](https://x.com/pj_sekai/status/2135631491430224242)
+<br>
+#セカイの4コマ #ニーゴ
 
 ---
 
 **DATE**: 12/23（水） 15:00
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2135616402790785371"></a>
-</blockquote>
+[📝1枚でわ...](https://x.com/pj_sekai/status/2135616402790785371)
+<br>
+#ニーゴ
 
 ---
 
 **DATE**: 12/23（水） 14:00
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2135601295834992936"></a>
-</blockquote>
+[🎧総集編イ...](https://x.com/pj_sekai/status/2135601295834992936)
+<br>
+#セカイの4コマ #ニーゴ
 
 ---
 
 **DATE**: 12/23（水） 12:30
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2135578643531207110"></a>
-</blockquote>
+[本日19:...](https://x.com/pj_sekai/status/2135578643531207110)
 
 ---
 
 **DATE**: 12/23（水） 12:01
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2135571346172027119"></a>
-</blockquote>
+[🌎WORL...](https://x.com/pj_sekai/status/2135571346172027119)
 
 ---
 
@@ -5182,18 +5258,6 @@
 [『ヘレディ...](https://x.com/pj_sekai/status/2101645154759377001)
 <br>
 #ワンダショ
-
----
-
-**DATE**: 09/20（日） 21:00 イベント「**Drive to Dream！**」 終了
-
----
-
-**DATE**: 09/20（日） 10:00
-<br>
-[🎮プロジェ...](https://x.com/pj_sekai/status/2101476439354716611)
-<br>
-#プロセカCS
 
 <script>
 let nowDt = new Date();
