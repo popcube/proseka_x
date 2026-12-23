@@ -1,7 +1,7 @@
 
 ## プロセカX(旧Twitter) 投稿記録
 当サイトは非公式です。プロセカ運営とは関係がありません。
-### 最終更新：2026/12/24 01:48
+### 最終更新：2026/12/24 08:41
 
 
 ---
@@ -10,6 +10,14 @@
 <br>
 <blockquote class="twitter-tweet">
 <a href="https://twitter.com/pj_sekai/status/2127599050656747798"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/23（水） 21:18
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2135711623323201731"></a>
 </blockquote>
 
 ---
@@ -46,11 +54,27 @@
 
 ---
 
+**DATE**: 12/23（水） 20:50
+<br>
+[🎍行く年来...](https://x.com/pj_sekai/status/2135704721314979957)
+<br>
+#プロセカ放送局
+
+---
+
+**DATE**: 12/23（水） 20:45
+<br>
+[🎍お正月も...](https://x.com/pj_sekai/status/2135703284015038810)
+<br>
+#プロセカ放送局
+
+---
+
 **DATE**: 12/23（水） 20:39
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2135701856903197121"></a>
-</blockquote>
+[㊗️202...](https://x.com/pj_sekai/status/2135701856903197121)
+<br>
+#プロセカ放送局
 
 ---
 
@@ -78,11 +102,35 @@
 
 ---
 
+**DATE**: 12/23（水） 20:28
+<br>
+[🎶APPE...](https://x.com/pj_sekai/status/2135699013433463270)
+<br>
+#プロセカ放送局
+
+---
+
+**DATE**: 12/23（水） 20:16
+<br>
+[🎨一緒につ...](https://x.com/pj_sekai/status/2135696044025606278)
+<br>
+#プロセカ放送局
+
+---
+
 **DATE**: 12/23（水） 20:06
 <br>
 [🎊一緒につ...](https://x.com/pj_sekai/status/2135693565728850221)
 <br>
 #プロセカ放送局
+
+---
+
+**DATE**: 12/23（水） 19:15
+<br>
+[🎧総集編イ...](https://x.com/pj_sekai/status/2135680564313071772)
+<br>
+#ニーゴ
 
 ---
 
@@ -968,7 +1016,7 @@
 
 **DATE**: 12/01（火） 17:13
 <br>
-[👗一緒につ...](https://x.com/pj_sekai/status/2127677412108571050)
+[NEWS内...](https://x.com/pj_sekai/status/2127677414679691669)
 <br>
 #プロセカ衣装デザイン
 
@@ -976,7 +1024,7 @@
 
 **DATE**: 12/01（火） 17:13
 <br>
-[NEWS内...](https://x.com/pj_sekai/status/2127677414679691669)
+[👗一緒につ...](https://x.com/pj_sekai/status/2127677412108571050)
 <br>
 #プロセカ衣装デザイン
 
@@ -1064,13 +1112,13 @@
 
 **DATE**: 11/30（月） 12:45
 <br>
-[「Back...](https://x.com/pj_sekai/status/2127247744264032556)
+[【集中でき...](https://x.com/pj_sekai/status/2127247746277195982)
 
 ---
 
 **DATE**: 11/30（月） 12:45
 <br>
-[【集中でき...](https://x.com/pj_sekai/status/2127247746277195982)
+[「Back...](https://x.com/pj_sekai/status/2127247744264032556)
 
 ---
 
@@ -1780,13 +1828,13 @@
 
 **DATE**: 11/24（火） 18:01
 <br>
-[フレームは...](https://x.com/pj_sekai/status/2125152694319174113)
+[11月25...](https://x.com/pj_sekai/status/2125152694004482464)
 
 ---
 
 **DATE**: 11/24（火） 18:01
 <br>
-[11月25...](https://x.com/pj_sekai/status/2125152694004482464)
+[フレームは...](https://x.com/pj_sekai/status/2125152694319174113)
 
 ---
 
@@ -3321,13 +3369,13 @@
 
 **DATE**: 10/25（日） 17:01
 <br>
-[みのり・遥...](https://x.com/pj_sekai/status/2114265958667997486)
+[愛莉・雫の...](https://x.com/pj_sekai/status/2114265958982574354)
 
 ---
 
 **DATE**: 10/25（日） 17:01
 <br>
-[愛莉・雫の...](https://x.com/pj_sekai/status/2114265958982574354)
+[みのり・遥...](https://x.com/pj_sekai/status/2114265958667997486)
 
 ---
 
@@ -5244,20 +5292,6 @@
 **DATE**: 09/22（火） 11:43
 <br>
 [下記楽曲の...](https://x.com/pj_sekai/status/2102227324012003803)
-
----
-
-**DATE**: 09/20（日） 21:33
-<br>
-[👑ワンダー...](https://x.com/pj_sekai/status/2101650855493767196)
-
----
-
-**DATE**: 09/20（日） 21:10
-<br>
-[『ヘレディ...](https://x.com/pj_sekai/status/2101645154759377001)
-<br>
-#ワンダショ
 
 <script>
 let nowDt = new Date();
