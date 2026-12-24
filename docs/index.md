@@ -1,7 +1,7 @@
 
 ## プロセカX(旧Twitter) 投稿記録
 当サイトは非公式です。プロセカ運営とは関係がありません。
-### 最終更新：2026/12/24 08:54
+### 最終更新：2026/12/24 13:08
 
 
 ---
@@ -10,6 +10,22 @@
 <br>
 <blockquote class="twitter-tweet">
 <a href="https://twitter.com/pj_sekai/status/2127599050656747798"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/24（木） 12:00
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2135933504667980166"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/24（木） 10:00
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2135903288235102318"></a>
 </blockquote>
 
 ---
@@ -38,19 +54,27 @@
 
 ---
 
+**DATE**: 12/23（水） 21:14
+<br>
+[🎵オリジナ...](https://x.com/pj_sekai/status/2135710562239832535)
+<br>
+#プロセカ放送局
+
+---
+
 **DATE**: 12/23（水） 21:13
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2135710462834790550"></a>
-</blockquote>
+[☘️MOR...](https://x.com/pj_sekai/status/2135710462834790550)
+<br>
+#プロセカ放送局
 
 ---
 
 **DATE**: 12/23（水） 21:05
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2135708486902452596"></a>
-</blockquote>
+[🎥ミニアニ...](https://x.com/pj_sekai/status/2135708486902452596)
+<br>
+#プロセカ放送局
 
 ---
 
@@ -3377,13 +3401,13 @@
 
 **DATE**: 10/25（日） 17:01
 <br>
-[愛莉・雫の...](https://x.com/pj_sekai/status/2114265958982574354)
+[みのり・遥...](https://x.com/pj_sekai/status/2114265958667997486)
 
 ---
 
 **DATE**: 10/25（日） 17:01
 <br>
-[みのり・遥...](https://x.com/pj_sekai/status/2114265958667997486)
+[愛莉・雫の...](https://x.com/pj_sekai/status/2114265958982574354)
 
 ---
 
@@ -4065,13 +4089,13 @@
 
 **DATE**: 10/12（月） 12:16
 <br>
-[「Soun...](https://x.com/pj_sekai/status/2109483323798286336)
+[【先輩から...](https://x.com/pj_sekai/status/2109483326067372201)
 
 ---
 
 **DATE**: 10/12（月） 12:16
 <br>
-[【先輩から...](https://x.com/pj_sekai/status/2109483326067372201)
+[「Soun...](https://x.com/pj_sekai/status/2109483323798286336)
 
 ---
 
