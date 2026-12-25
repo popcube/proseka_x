@@ -1,7 +1,7 @@
 
 ## プロセカX(旧Twitter) 投稿記録
 当サイトは非公式です。プロセカ運営とは関係がありません。
-### 最終更新：2026/12/25 18:45
+### 最終更新：2026/12/26 01:52
 
 
 ---
@@ -10,6 +10,22 @@
 <br>
 <blockquote class="twitter-tweet">
 <a href="https://twitter.com/pj_sekai/status/2127599050656747798"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/25（金） 21:05
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2136433190491525156"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/25（金） 18:02
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2136386974806081911"></a>
 </blockquote>
 
 ---
@@ -25,32 +41,52 @@
 **DATE**: 12/25（金） 18:02
 <br>
 <blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2136386970880213212"></a>
+<a href="https://twitter.com/pj_sekai/status/2136386973199638845"></a>
 </blockquote>
+
+---
+
+**DATE**: 12/25（金） 18:02
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2136386972411134099"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/25（金） 18:02
+<br>
+[プロセカに...](https://x.com/pj_sekai/status/2136386971622621658)
+
+---
+
+**DATE**: 12/25（金） 18:02
+<br>
+[プロセカに...](https://x.com/pj_sekai/status/2136386970880213212)
 
 ---
 
 **DATE**: 12/25（金） 18:00
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2136386472123170975"></a>
-</blockquote>
+[12月26...](https://x.com/pj_sekai/status/2136386472123170975)
+<br>
+#ミクはいいぞ #リンはいいぞ #レンはいいぞ #ルカはいいぞ #MEIKOはいいぞ #KAITOはいいぞ
 
 ---
 
 **DATE**: 12/25（金） 14:00
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2136326069267661087"></a>
-</blockquote>
+[🎧総集編イ...](https://x.com/pj_sekai/status/2136326069267661087)
+<br>
+#セカイの4コマ #ニーゴ
 
 ---
 
 **DATE**: 12/25（金） 12:00
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2136295903111655639"></a>
-</blockquote>
+[🎧総集編イ...](https://x.com/pj_sekai/status/2136295903111655639)
+<br>
+#セカイの4コマ #ニーゴ
 
 ---
 
@@ -1164,7 +1200,7 @@
 
 **DATE**: 12/01（火） 17:13
 <br>
-[NEWS内...](https://x.com/pj_sekai/status/2127677414679691669)
+[👗一緒につ...](https://x.com/pj_sekai/status/2127677412108571050)
 <br>
 #プロセカ衣装デザイン
 
@@ -1172,7 +1208,7 @@
 
 **DATE**: 12/01（火） 17:13
 <br>
-[👗一緒につ...](https://x.com/pj_sekai/status/2127677412108571050)
+[NEWS内...](https://x.com/pj_sekai/status/2127677414679691669)
 <br>
 #プロセカ衣装デザイン
 
@@ -1232,13 +1268,13 @@
 
 **DATE**: 11/30（月） 19:41
 <br>
-[【v7.1...](https://x.com/pj_sekai/status/2127352427435475257)
+[【v7.1...](https://x.com/pj_sekai/status/2127352425648656547)
 
 ---
 
 **DATE**: 11/30（月） 19:41
 <br>
-[【v7.1...](https://x.com/pj_sekai/status/2127352425648656547)
+[【v7.1...](https://x.com/pj_sekai/status/2127352427435475257)
 
 ---
 
@@ -1260,13 +1296,13 @@
 
 **DATE**: 11/30（月） 12:45
 <br>
-[「Back...](https://x.com/pj_sekai/status/2127247744264032556)
+[【集中でき...](https://x.com/pj_sekai/status/2127247746277195982)
 
 ---
 
 **DATE**: 11/30（月） 12:45
 <br>
-[【集中でき...](https://x.com/pj_sekai/status/2127247746277195982)
+[「Back...](https://x.com/pj_sekai/status/2127247744264032556)
 
 ---
 
@@ -1976,13 +2012,13 @@
 
 **DATE**: 11/24（火） 18:01
 <br>
-[11月25...](https://x.com/pj_sekai/status/2125152694004482464)
+[フレームは...](https://x.com/pj_sekai/status/2125152694319174113)
 
 ---
 
 **DATE**: 11/24（火） 18:01
 <br>
-[フレームは...](https://x.com/pj_sekai/status/2125152694319174113)
+[11月25...](https://x.com/pj_sekai/status/2125152694004482464)
 
 ---
 
@@ -2903,13 +2939,13 @@
 
 **DATE**: 10/31（土） 12:14
 <br>
-[「Lit ...](https://x.com/pj_sekai/status/2116368059934089570)
+[【鍵を壊す...](https://x.com/pj_sekai/status/2116368062131880045)
 
 ---
 
 **DATE**: 10/31（土） 12:14
 <br>
-[【鍵を壊す...](https://x.com/pj_sekai/status/2116368062131880045)
+[「Lit ...](https://x.com/pj_sekai/status/2116368059934089570)
 
 ---
 
@@ -5434,12 +5470,6 @@
 [🎮プロジェ...](https://x.com/pj_sekai/status/2102685135850389757)
 <br>
 #プロセカCS
-
----
-
-**DATE**: 09/22（火） 11:43
-<br>
-[下記楽曲の...](https://x.com/pj_sekai/status/2102227324012003803)
 
 <script>
 let nowDt = new Date();
