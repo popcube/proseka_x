@@ -1,7 +1,7 @@
 
 ## プロセカX(旧Twitter) 投稿記録
 当サイトは非公式です。プロセカ運営とは関係がありません。
-### 最終更新：2026/12/26 12:51
+### 最終更新：2026/12/26 18:18
 
 
 ---
@@ -14,43 +14,79 @@
 
 ---
 
-**DATE**: 12/26（土） 12:03
+**DATE**: 12/26（土） 17:01
 <br>
 <blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2136659138168144264"></a>
+<a href="https://twitter.com/pj_sekai/status/2136734006431592522"></a>
 </blockquote>
+
+---
+
+**DATE**: 12/26（土） 16:00
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2136718654884708686"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/26（土） 15:22
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2136709106656596439"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/26（土） 15:11
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2136706568037204334"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/26（土） 15:08
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2136705713158422618"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/26（土） 15:00 イベント「**バーチャル・シンガー Memories**」 開始
+
+---
+
+**DATE**: 12/26（土） 12:03
+<br>
+[🎤総集編イ...](https://x.com/pj_sekai/status/2136659200000565479)
+
+---
+
+**DATE**: 12/26（土） 12:03
+<br>
+[🎤総集編イ...](https://x.com/pj_sekai/status/2136659138168144264)
 
 ---
 
 **DATE**: 12/26（土） 11:30
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2136650708200128791"></a>
-</blockquote>
+[🎧総集編イ...](https://x.com/pj_sekai/status/2136650708200128791)
+<br>
+#ニーゴ
 
 ---
 
 **DATE**: 12/25（金） 21:05
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2136433190491525156"></a>
-</blockquote>
+[🎧️総集編...](https://x.com/pj_sekai/status/2136433190491525156)
+<br>
+#ニーゴ
 
 ---
 
-**DATE**: 12/25（金） 18:02
-<br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2136386974806081911"></a>
-</blockquote>
-
----
-
-**DATE**: 12/25（金） 18:02
-<br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2136386974004994408"></a>
-</blockquote>
+**DATE**: 12/25（金） 21:00 イベント「**25時、ナイトコードで。 Memories**」 終了
 
 ---
 
@@ -68,7 +104,19 @@
 
 **DATE**: 12/25（金） 18:02
 <br>
-[プロセカに...](https://x.com/pj_sekai/status/2136386971622621658)
+[プロセカに...](https://x.com/pj_sekai/status/2136386974004994408)
+
+---
+
+**DATE**: 12/25（金） 18:02
+<br>
+[プロセカに...](https://x.com/pj_sekai/status/2136386974806081911)
+
+---
+
+**DATE**: 12/25（金） 18:02
+<br>
+[12月26...](https://x.com/pj_sekai/status/2136386970221732038)
 
 ---
 
@@ -80,7 +128,7 @@
 
 **DATE**: 12/25（金） 18:02
 <br>
-[12月26...](https://x.com/pj_sekai/status/2136386970221732038)
+[プロセカに...](https://x.com/pj_sekai/status/2136386971622621658)
 
 ---
 
@@ -561,6 +609,10 @@
 [本日15:...](https://x.com/pj_sekai/status/2134893336947499413)
 <br>
 #ニーゴ
+
+---
+
+**DATE**: 12/21（月） 15:00 イベント「**25時、ナイトコードで。 Memories**」 開始
 
 ---
 
@@ -2030,13 +2082,13 @@
 
 **DATE**: 11/24（火） 18:01
 <br>
-[フレームは...](https://x.com/pj_sekai/status/2125152694319174113)
+[11月25...](https://x.com/pj_sekai/status/2125152694004482464)
 
 ---
 
 **DATE**: 11/24（火） 18:01
 <br>
-[11月25...](https://x.com/pj_sekai/status/2125152694004482464)
+[フレームは...](https://x.com/pj_sekai/status/2125152694319174113)
 
 ---
 
@@ -2624,13 +2676,13 @@
 
 **DATE**: 11/11（水） 12:06
 <br>
-[【きらめく...](https://x.com/pj_sekai/status/2120352557193470160)
+[「Capt...](https://x.com/pj_sekai/status/2120352555448643944)
 
 ---
 
 **DATE**: 11/11（水） 12:06
 <br>
-[「Capt...](https://x.com/pj_sekai/status/2120352555448643944)
+[【きらめく...](https://x.com/pj_sekai/status/2120352557193470160)
 
 ---
 
@@ -3571,13 +3623,13 @@
 
 **DATE**: 10/25（日） 17:01
 <br>
-[みのり・遥...](https://x.com/pj_sekai/status/2114265958667997486)
+[愛莉・雫の...](https://x.com/pj_sekai/status/2114265958982574354)
 
 ---
 
 **DATE**: 10/25（日） 17:01
 <br>
-[愛莉・雫の...](https://x.com/pj_sekai/status/2114265958982574354)
+[みのり・遥...](https://x.com/pj_sekai/status/2114265958667997486)
 
 ---
 
@@ -4259,13 +4311,13 @@
 
 **DATE**: 10/12（月） 12:16
 <br>
-[「Soun...](https://x.com/pj_sekai/status/2109483323798286336)
+[【先輩から...](https://x.com/pj_sekai/status/2109483326067372201)
 
 ---
 
 **DATE**: 10/12（月） 12:16
 <br>
-[【先輩から...](https://x.com/pj_sekai/status/2109483326067372201)
+[「Soun...](https://x.com/pj_sekai/status/2109483323798286336)
 
 ---
 
