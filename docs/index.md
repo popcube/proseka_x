@@ -1,7 +1,7 @@
 
 ## プロセカX(旧Twitter) 投稿記録
 当サイトは非公式です。プロセカ運営とは関係がありません。
-### 最終更新：2026/12/27 18:43
+### 最終更新：2026/12/28 01:39
 
 
 ---
@@ -10,6 +10,14 @@
 <br>
 <blockquote class="twitter-tweet">
 <a href="https://twitter.com/pj_sekai/status/2127599050656747798"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/27（日） 20:00
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2137141443823083943"></a>
 </blockquote>
 
 ---
@@ -48,9 +56,9 @@
 
 **DATE**: 12/27（日） 00:02
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2136839955909333102"></a>
-</blockquote>
+[🎤鏡音レン...](https://x.com/pj_sekai/status/2136839955909333102)
+<br>
+#鏡音レン #鏡音19th
 
 ---
 
@@ -190,7 +198,7 @@
 
 **DATE**: 12/25（金） 18:02
 <br>
-[プロセカに...](https://x.com/pj_sekai/status/2136386973199638845)
+[プロセカに...](https://x.com/pj_sekai/status/2136386974806081911)
 
 ---
 
@@ -202,7 +210,7 @@
 
 **DATE**: 12/25（金） 18:02
 <br>
-[プロセカに...](https://x.com/pj_sekai/status/2136386974806081911)
+[プロセカに...](https://x.com/pj_sekai/status/2136386973199638845)
 
 ---
 
@@ -214,7 +222,7 @@
 
 **DATE**: 12/25（金） 18:02
 <br>
-[12月26...](https://x.com/pj_sekai/status/2136386970221732038)
+[プロセカに...](https://x.com/pj_sekai/status/2136386971622621658)
 
 ---
 
@@ -226,7 +234,7 @@
 
 **DATE**: 12/25（金） 18:02
 <br>
-[プロセカに...](https://x.com/pj_sekai/status/2136386971622621658)
+[12月26...](https://x.com/pj_sekai/status/2136386970221732038)
 
 ---
 
@@ -471,6 +479,10 @@
 [🎊一緒につ...](https://x.com/pj_sekai/status/2135693565728850221)
 <br>
 #プロセカ放送局
+
+---
+
+**DATE**: 12/23（水） 19:30 「**プロセカ放送局 第39回**」 放送開始
 
 ---
 
@@ -1436,13 +1448,13 @@
 
 **DATE**: 11/30（月） 19:41
 <br>
-[【v7.1...](https://x.com/pj_sekai/status/2127352427435475257)
+[【v7.1...](https://x.com/pj_sekai/status/2127352425648656547)
 
 ---
 
 **DATE**: 11/30（月） 19:41
 <br>
-[【v7.1...](https://x.com/pj_sekai/status/2127352425648656547)
+[【v7.1...](https://x.com/pj_sekai/status/2127352427435475257)
 
 ---
 
@@ -1464,13 +1476,13 @@
 
 **DATE**: 11/30（月） 12:45
 <br>
-[【集中でき...](https://x.com/pj_sekai/status/2127247746277195982)
+[「Back...](https://x.com/pj_sekai/status/2127247744264032556)
 
 ---
 
 **DATE**: 11/30（月） 12:45
 <br>
-[「Back...](https://x.com/pj_sekai/status/2127247744264032556)
+[【集中でき...](https://x.com/pj_sekai/status/2127247746277195982)
 
 ---
 
@@ -2042,6 +2054,10 @@
 
 ---
 
+**DATE**: 11/25（水） 19:30 「**プロセカ放送局 第38回**」 放送開始
+
+---
+
 **DATE**: 11/25（水） 19:25
 <br>
 [💫総集編イ...](https://x.com/pj_sekai/status/2125536220579082513)
@@ -2180,13 +2196,13 @@
 
 **DATE**: 11/24（火） 18:01
 <br>
-[フレームは...](https://x.com/pj_sekai/status/2125152694319174113)
+[11月25...](https://x.com/pj_sekai/status/2125152694004482464)
 
 ---
 
 **DATE**: 11/24（火） 18:01
 <br>
-[11月25...](https://x.com/pj_sekai/status/2125152694004482464)
+[フレームは...](https://x.com/pj_sekai/status/2125152694319174113)
 
 ---
 
@@ -2774,13 +2790,13 @@
 
 **DATE**: 11/11（水） 12:06
 <br>
-[「Capt...](https://x.com/pj_sekai/status/2120352555448643944)
+[【きらめく...](https://x.com/pj_sekai/status/2120352557193470160)
 
 ---
 
 **DATE**: 11/11（水） 12:06
 <br>
-[【きらめく...](https://x.com/pj_sekai/status/2120352557193470160)
+[「Capt...](https://x.com/pj_sekai/status/2120352555448643944)
 
 ---
 
@@ -3107,13 +3123,13 @@
 
 **DATE**: 10/31（土） 12:14
 <br>
-[【鍵を壊す...](https://x.com/pj_sekai/status/2116368062131880045)
+[「Lit ...](https://x.com/pj_sekai/status/2116368059934089570)
 
 ---
 
 **DATE**: 10/31（土） 12:14
 <br>
-[「Lit ...](https://x.com/pj_sekai/status/2116368059934089570)
+[【鍵を壊す...](https://x.com/pj_sekai/status/2116368062131880045)
 
 ---
 
@@ -3457,6 +3473,10 @@
 
 ---
 
+**DATE**: 10/28（水） 19:30 「**プロセカ放送局 第37回**」 放送開始
+
+---
+
 **DATE**: 10/28（水） 19:00
 <br>
 [☘️総集編...](https://x.com/pj_sekai/status/2115383069112705306)
@@ -3721,13 +3741,13 @@
 
 **DATE**: 10/25（日） 17:01
 <br>
-[愛莉・雫の...](https://x.com/pj_sekai/status/2114265958982574354)
+[みのり・遥...](https://x.com/pj_sekai/status/2114265958667997486)
 
 ---
 
 **DATE**: 10/25（日） 17:01
 <br>
-[みのり・遥...](https://x.com/pj_sekai/status/2114265958667997486)
+[愛莉・雫の...](https://x.com/pj_sekai/status/2114265958982574354)
 
 ---
 
@@ -4409,25 +4429,25 @@
 
 **DATE**: 10/12（月） 12:16
 <br>
-[「Soun...](https://x.com/pj_sekai/status/2109483323798286336)
+[【先輩から...](https://x.com/pj_sekai/status/2109483326067372201)
 
 ---
 
 **DATE**: 10/12（月） 12:16
 <br>
-[【先輩から...](https://x.com/pj_sekai/status/2109483326067372201)
-
----
-
-**DATE**: 10/12（月） 12:15
-<br>
-[「Soun...](https://x.com/pj_sekai/status/2109483150518964287)
+[「Soun...](https://x.com/pj_sekai/status/2109483323798286336)
 
 ---
 
 **DATE**: 10/12（月） 12:15
 <br>
 [【今はただ...](https://x.com/pj_sekai/status/2109483152519626798)
+
+---
+
+**DATE**: 10/12（月） 12:15
+<br>
+[「Soun...](https://x.com/pj_sekai/status/2109483150518964287)
 
 ---
 
@@ -5617,19 +5637,15 @@
 
 ---
 
+**DATE**: 09/24（木） 19:30 「**プロセカ放送局 6周年スペシャル**」 放送開始
+
+---
+
 **DATE**: 09/24（木） 18:00
 <br>
 [🎮プロジェ...](https://x.com/pj_sekai/status/2103046782913806602)
 <br>
 #プロセカCS
-
----
-
-**DATE**: 09/24（木） 12:03
-<br>
-[9月25日...](https://x.com/pj_sekai/status/2102957146602414565)
-<br>
-#セカラジ
 
 <script>
 let nowDt = new Date();
