@@ -1,7 +1,7 @@
 
 ## プロセカX(旧Twitter) 投稿記録
 当サイトは非公式です。プロセカ運営とは関係がありません。
-### 最終更新：2026/12/28 19:42
+### 最終更新：2026/12/29 06:09
 
 
 ---
@@ -10,6 +10,22 @@
 <br>
 <blockquote class="twitter-tweet">
 <a href="https://twitter.com/pj_sekai/status/2127599050656747798"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/28（月） 20:00
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2137503839851069946"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/28（月） 19:30
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2137496278770888720"></a>
 </blockquote>
 
 ---
@@ -38,19 +54,21 @@
 
 ---
 
+**DATE**: 12/28（月） 16:00
+<br>
+[🎤総集編イ...](https://x.com/pj_sekai/status/2137443432607948867)
+
+---
+
 **DATE**: 12/28（月） 14:00
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2137413239377887697"></a>
-</blockquote>
+[🎤総集編イ...](https://x.com/pj_sekai/status/2137413239377887697)
 
 ---
 
 **DATE**: 12/28（月） 12:06
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2137384588892897359"></a>
-</blockquote>
+[本日12時...](https://x.com/pj_sekai/status/2137384588892897359)
 
 ---
 
@@ -2240,13 +2258,13 @@
 
 **DATE**: 11/24（火） 18:01
 <br>
-[11月25...](https://x.com/pj_sekai/status/2125152694004482464)
+[フレームは...](https://x.com/pj_sekai/status/2125152694319174113)
 
 ---
 
 **DATE**: 11/24（火） 18:01
 <br>
-[フレームは...](https://x.com/pj_sekai/status/2125152694319174113)
+[11月25...](https://x.com/pj_sekai/status/2125152694004482464)
 
 ---
 
@@ -5470,30 +5488,6 @@
 **DATE**: 09/27（日） 12:05
 <br>
 [もうすぐ6...](https://x.com/pj_sekai/status/2104044718661517721)
-
----
-
-**DATE**: 09/25（金） 20:00 イベント「**Connect to SEKAI！**」 開始
-
----
-
-**DATE**: 09/25（金） 18:01
-<br>
-[🎮プロジェ...](https://x.com/pj_sekai/status/2103409512753619103)
-<br>
-#プロセカCS
-
----
-
-**DATE**: 09/25（金） 12:08
-<br>
-[フィナーレ...](https://x.com/pj_sekai/status/2103320695048745337)
-
----
-
-**DATE**: 09/25（金） 12:06
-<br>
-[本日12時...](https://x.com/pj_sekai/status/2103320168202207619)
 
 <script>
 let nowDt = new Date();
