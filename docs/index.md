@@ -1,7 +1,7 @@
 
 ## プロセカX(旧Twitter) 投稿記録
 当サイトは非公式です。プロセカ運営とは関係がありません。
-### 最終更新：2026/12/30 19:10
+### 最終更新：2026/12/31 02:39
 
 
 ---
@@ -11,6 +11,18 @@
 <blockquote class="twitter-tweet">
 <a href="https://twitter.com/pj_sekai/status/2127599050656747798"></a>
 </blockquote>
+
+---
+
+**DATE**: 12/30（水） 21:07
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2138245594242261452"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/30（水） 21:00 イベント「**バーチャル・シンガー Memories**」 終了
 
 ---
 
@@ -48,9 +60,7 @@
 
 **DATE**: 12/30（水） 12:00
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2138107819576467721"></a>
-</blockquote>
+[🎤総集編イ...](https://x.com/pj_sekai/status/2138107819576467721)
 
 ---
 
@@ -346,7 +356,7 @@
 
 **DATE**: 12/25（金） 18:02
 <br>
-[プロセカに...](https://x.com/pj_sekai/status/2136386974806081911)
+[プロセカに...](https://x.com/pj_sekai/status/2136386972411134099)
 
 ---
 
@@ -358,7 +368,7 @@
 
 **DATE**: 12/25（金） 18:02
 <br>
-[プロセカに...](https://x.com/pj_sekai/status/2136386972411134099)
+[プロセカに...](https://x.com/pj_sekai/status/2136386974806081911)
 
 ---
 
@@ -1528,7 +1538,7 @@
 
 **DATE**: 12/01（火） 17:13
 <br>
-[NEWS内...](https://x.com/pj_sekai/status/2127677414679691669)
+[👗一緒につ...](https://x.com/pj_sekai/status/2127677412108571050)
 <br>
 #プロセカ衣装デザイン
 
@@ -1536,7 +1546,7 @@
 
 **DATE**: 12/01（火） 17:13
 <br>
-[👗一緒につ...](https://x.com/pj_sekai/status/2127677412108571050)
+[NEWS内...](https://x.com/pj_sekai/status/2127677414679691669)
 <br>
 #プロセカ衣装デザイン
 
@@ -4589,13 +4599,13 @@
 
 **DATE**: 10/12（月） 12:15
 <br>
-[「Soun...](https://x.com/pj_sekai/status/2109483150518964287)
+[【今はただ...](https://x.com/pj_sekai/status/2109483152519626798)
 
 ---
 
 **DATE**: 10/12（月） 12:15
 <br>
-[【今はただ...](https://x.com/pj_sekai/status/2109483152519626798)
+[「Soun...](https://x.com/pj_sekai/status/2109483150518964287)
 
 ---
 
@@ -5568,12 +5578,6 @@
 [🎮プロジェ...](https://x.com/pj_sekai/status/2104133954471141802)
 <br>
 #プロセカCS
-
----
-
-**DATE**: 09/27（日） 12:05
-<br>
-[もうすぐ6...](https://x.com/pj_sekai/status/2104044718661517721)
 
 <script>
 let nowDt = new Date();
