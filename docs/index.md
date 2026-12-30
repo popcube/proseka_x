@@ -1,7 +1,7 @@
 
 ## プロセカX(旧Twitter) 投稿記録
 当サイトは非公式です。プロセカ運営とは関係がありません。
-### 最終更新：2026/12/30 03:11
+### 最終更新：2026/12/30 13:11
 
 
 ---
@@ -10,6 +10,38 @@
 <br>
 <blockquote class="twitter-tweet">
 <a href="https://twitter.com/pj_sekai/status/2127599050656747798"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/30（水） 12:04
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2138108904634778020"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/30（水） 12:03
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2138108568104776161"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/30（水） 12:00
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2138107819576467721"></a>
+</blockquote>
+
+---
+
+**DATE**: 12/30（水） 11:44
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2138103958879244674"></a>
 </blockquote>
 
 ---
@@ -24,33 +56,25 @@
 
 **DATE**: 12/29（火） 18:00
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2137836035702681641"></a>
-</blockquote>
+[🎤総集編イ...](https://x.com/pj_sekai/status/2137836035702681641)
 
 ---
 
 **DATE**: 12/29（火） 16:00
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2137805818057920846"></a>
-</blockquote>
+[🎤総集編イ...](https://x.com/pj_sekai/status/2137805818057920846)
 
 ---
 
 **DATE**: 12/29（火） 15:04
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2137791902191902876"></a>
-</blockquote>
+[追加楽曲紹...](https://x.com/pj_sekai/status/2137791902191902876)
 
 ---
 
 **DATE**: 12/29（火） 15:04
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2137791889894257119"></a>
-</blockquote>
+[本日15時...](https://x.com/pj_sekai/status/2137791889894257119)
 
 ---
 
@@ -310,13 +334,7 @@
 
 **DATE**: 12/25（金） 18:02
 <br>
-[プロセカに...](https://x.com/pj_sekai/status/2136386974004994408)
-
----
-
-**DATE**: 12/25（金） 18:02
-<br>
-[プロセカに...](https://x.com/pj_sekai/status/2136386974806081911)
+[プロセカに...](https://x.com/pj_sekai/status/2136386973199638845)
 
 ---
 
@@ -328,7 +346,13 @@
 
 **DATE**: 12/25（金） 18:02
 <br>
-[プロセカに...](https://x.com/pj_sekai/status/2136386973199638845)
+[プロセカに...](https://x.com/pj_sekai/status/2136386974004994408)
+
+---
+
+**DATE**: 12/25（金） 18:02
+<br>
+[プロセカに...](https://x.com/pj_sekai/status/2136386974806081911)
 
 ---
 
@@ -1560,13 +1584,13 @@
 
 **DATE**: 11/30（月） 19:41
 <br>
-[【v7.1...](https://x.com/pj_sekai/status/2127352425648656547)
+[【v7.1...](https://x.com/pj_sekai/status/2127352427435475257)
 
 ---
 
 **DATE**: 11/30（月） 19:41
 <br>
-[【v7.1...](https://x.com/pj_sekai/status/2127352427435475257)
+[【v7.1...](https://x.com/pj_sekai/status/2127352425648656547)
 
 ---
 
@@ -2308,13 +2332,13 @@
 
 **DATE**: 11/24（火） 18:01
 <br>
-[11月25...](https://x.com/pj_sekai/status/2125152694004482464)
+[フレームは...](https://x.com/pj_sekai/status/2125152694319174113)
 
 ---
 
 **DATE**: 11/24（火） 18:01
 <br>
-[フレームは...](https://x.com/pj_sekai/status/2125152694319174113)
+[11月25...](https://x.com/pj_sekai/status/2125152694004482464)
 
 ---
 
