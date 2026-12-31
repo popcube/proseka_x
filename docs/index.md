@@ -1,7 +1,7 @@
 
 ## プロセカX(旧Twitter) 投稿記録
 当サイトは非公式です。プロセカ運営とは関係がありません。
-### 最終更新：2026/12/31 02:39
+### 最終更新：2026/12/31 09:43
 
 
 ---
@@ -23,6 +23,14 @@
 ---
 
 **DATE**: 12/30（水） 21:00 イベント「**バーチャル・シンガー Memories**」 終了
+
+---
+
+**DATE**: 12/30（水） 16:00
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2138168209563918662"></a>
+</blockquote>
 
 ---
 
@@ -52,9 +60,7 @@
 
 **DATE**: 12/30（水） 12:03
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2138108568104776161"></a>
-</blockquote>
+[明日、12...](https://x.com/pj_sekai/status/2138108568104776161)
 
 ---
 
@@ -4599,13 +4605,13 @@
 
 **DATE**: 10/12（月） 12:15
 <br>
-[【今はただ...](https://x.com/pj_sekai/status/2109483152519626798)
+[「Soun...](https://x.com/pj_sekai/status/2109483150518964287)
 
 ---
 
 **DATE**: 10/12（月） 12:15
 <br>
-[「Soun...](https://x.com/pj_sekai/status/2109483150518964287)
+[【今はただ...](https://x.com/pj_sekai/status/2109483152519626798)
 
 ---
 
@@ -5570,14 +5576,6 @@
 **DATE**: 09/28（月） 14:28
 <br>
 [【アップデ...](https://x.com/pj_sekai/status/2104443038575849789)
-
----
-
-**DATE**: 09/27（日） 18:00
-<br>
-[🎮プロジェ...](https://x.com/pj_sekai/status/2104133954471141802)
-<br>
-#プロセカCS
 
 <script>
 let nowDt = new Date();
