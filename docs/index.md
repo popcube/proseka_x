@@ -1,7 +1,7 @@
 
 ## プロセカX(旧Twitter) 投稿記録
 当サイトは非公式です。プロセカ運営とは関係がありません。
-### 最終更新：2026/12/31 19:01
+### 最終更新：2027/01/01 02:52
 
 
 ---
@@ -10,6 +10,14 @@
 <br>
 <blockquote class="twitter-tweet">
 <a href="https://twitter.com/pj_sekai/status/2127599050656747798"></a>
+</blockquote>
+
+---
+
+**DATE**: 01/01（金） 00:00
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2138651438859292709"></a>
 </blockquote>
 
 ---
@@ -34,11 +42,17 @@
 
 ---
 
-**DATE**: 12/31（木） 12:52
+**DATE**: 12/31（木） 12:54
 <br>
 <blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2138483507873849445"></a>
+<a href="https://twitter.com/pj_sekai/status/2138483869523550462"></a>
 </blockquote>
+
+---
+
+**DATE**: 12/31（木） 12:52
+<br>
+[「[202...](https://x.com/pj_sekai/status/2138483507873849445)
 
 ---
 
@@ -52,9 +66,7 @@
 
 **DATE**: 12/31（木） 12:51
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2138483233847406843"></a>
-</blockquote>
+[【とってお...](https://x.com/pj_sekai/status/2138483233847406843)
 
 ---
 
@@ -66,19 +78,25 @@
 
 **DATE**: 12/31（木） 12:48
 <br>
-[「[202...](https://x.com/pj_sekai/status/2138482326715978050)
+[【変わり続...](https://x.com/pj_sekai/status/2138482328708235605)
 
 ---
 
 **DATE**: 12/31（木） 12:48
 <br>
-[【変わり続...](https://x.com/pj_sekai/status/2138482328708235605)
+[「[202...](https://x.com/pj_sekai/status/2138482326715978050)
 
 ---
 
 **DATE**: 12/31（木） 12:45
 <br>
 [【希望を届...](https://x.com/pj_sekai/status/2138481712116212116)
+
+---
+
+**DATE**: 12/31（木） 12:45
+<br>
+[「[202...](https://x.com/pj_sekai/status/2138481690633019716)
 
 ---
 
@@ -103,6 +121,12 @@
 **DATE**: 12/31（木） 12:37
 <br>
 [🎍新春！開...](https://x.com/pj_sekai/status/2138479636812292345)
+
+---
+
+**DATE**: 12/31（木） 12:36
+<br>
+[🎍行く年来...](https://x.com/pj_sekai/status/2138479378845794655)
 
 ---
 
@@ -444,7 +468,13 @@
 
 **DATE**: 12/25（金） 18:02
 <br>
-[プロセカに...](https://x.com/pj_sekai/status/2136386974004994408)
+[プロセカに...](https://x.com/pj_sekai/status/2136386974806081911)
+
+---
+
+**DATE**: 12/25（金） 18:02
+<br>
+[プロセカに...](https://x.com/pj_sekai/status/2136386973199638845)
 
 ---
 
@@ -456,13 +486,7 @@
 
 **DATE**: 12/25（金） 18:02
 <br>
-[プロセカに...](https://x.com/pj_sekai/status/2136386974806081911)
-
----
-
-**DATE**: 12/25（金） 18:02
-<br>
-[プロセカに...](https://x.com/pj_sekai/status/2136386973199638845)
+[プロセカに...](https://x.com/pj_sekai/status/2136386974004994408)
 
 ---
 
@@ -1694,13 +1718,13 @@
 
 **DATE**: 11/30（月） 19:41
 <br>
-[【v7.1...](https://x.com/pj_sekai/status/2127352425648656547)
+[【v7.1...](https://x.com/pj_sekai/status/2127352427435475257)
 
 ---
 
 **DATE**: 11/30（月） 19:41
 <br>
-[【v7.1...](https://x.com/pj_sekai/status/2127352427435475257)
+[【v7.1...](https://x.com/pj_sekai/status/2127352425648656547)
 
 ---
 
@@ -1722,13 +1746,13 @@
 
 **DATE**: 11/30（月） 12:45
 <br>
-[【集中でき...](https://x.com/pj_sekai/status/2127247746277195982)
+[「Back...](https://x.com/pj_sekai/status/2127247744264032556)
 
 ---
 
 **DATE**: 11/30（月） 12:45
 <br>
-[「Back...](https://x.com/pj_sekai/status/2127247744264032556)
+[【集中でき...](https://x.com/pj_sekai/status/2127247746277195982)
 
 ---
 
@@ -3036,13 +3060,13 @@
 
 **DATE**: 11/11（水） 12:06
 <br>
-[【きらめく...](https://x.com/pj_sekai/status/2120352557193470160)
+[「Capt...](https://x.com/pj_sekai/status/2120352555448643944)
 
 ---
 
 **DATE**: 11/11（水） 12:06
 <br>
-[「Capt...](https://x.com/pj_sekai/status/2120352555448643944)
+[【きらめく...](https://x.com/pj_sekai/status/2120352557193470160)
 
 ---
 
@@ -4675,13 +4699,13 @@
 
 **DATE**: 10/12（月） 12:16
 <br>
-[【先輩から...](https://x.com/pj_sekai/status/2109483326067372201)
+[「Soun...](https://x.com/pj_sekai/status/2109483323798286336)
 
 ---
 
 **DATE**: 10/12（月） 12:16
 <br>
-[「Soun...](https://x.com/pj_sekai/status/2109483323798286336)
+[【先輩から...](https://x.com/pj_sekai/status/2109483326067372201)
 
 ---
 
@@ -5646,18 +5670,6 @@
 [🎮プロジェ...](https://x.com/pj_sekai/status/2104496336729170169)
 <br>
 #プロセカCS
-
----
-
-**DATE**: 09/28（月） 14:29
-<br>
-[【メンテナ...](https://x.com/pj_sekai/status/2104443323159330837)
-
----
-
-**DATE**: 09/28（月） 14:28
-<br>
-[【アップデ...](https://x.com/pj_sekai/status/2104443038575849789)
 
 <script>
 let nowDt = new Date();
