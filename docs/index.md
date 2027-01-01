@@ -1,7 +1,7 @@
 
 ## プロセカX(旧Twitter) 投稿記録
 当サイトは非公式です。プロセカ運営とは関係がありません。
-### 最終更新：2027/01/01 13:40
+### 最終更新：2027/01/01 19:32
 
 
 ---
@@ -10,6 +10,30 @@
 <br>
 <blockquote class="twitter-tweet">
 <a href="https://twitter.com/pj_sekai/status/2127599050656747798"></a>
+</blockquote>
+
+---
+
+**DATE**: 01/01（金） 17:12
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2138911243075481626"></a>
+</blockquote>
+
+---
+
+**DATE**: 01/01（金） 15:05
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2138879141407756593"></a>
+</blockquote>
+
+---
+
+**DATE**: 01/01（金） 15:04
+<br>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/pj_sekai/status/2138879110718042160"></a>
 </blockquote>
 
 ---
@@ -30,27 +54,43 @@
 
 ---
 
+**DATE**: 01/01（金） 12:01
+<br>
+[1月1日0...](https://x.com/pj_sekai/status/2138832838506303562)
+
+---
+
+**DATE**: 01/01（金） 00:02
+<br>
+[㊗️[20...](https://x.com/pj_sekai/status/2138651903802151063)
+
+---
+
+**DATE**: 01/01（金） 00:01
+<br>
+[🙏新春！プ...](https://x.com/pj_sekai/status/2138651659681079651)
+
+---
+
 **DATE**: 01/01（金） 00:00
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2138651438859292709"></a>
-</blockquote>
+[🎍あけまし...](https://x.com/pj_sekai/status/2138651438859292709)
+<br>
+#謹賀新年
 
 ---
 
 **DATE**: 12/31（木） 15:36
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2138524711164490224"></a>
-</blockquote>
+[追加楽曲紹...](https://x.com/pj_sekai/status/2138524711164490224)
 
 ---
 
 **DATE**: 12/31（木） 15:34
 <br>
-<blockquote class="twitter-tweet">
-<a href="https://twitter.com/pj_sekai/status/2138524084996817258"></a>
-</blockquote>
+[本日15時...](https://x.com/pj_sekai/status/2138524084996817258)
+<br>
+#モモジャン
 
 ---
 
@@ -504,6 +544,12 @@
 
 **DATE**: 12/25（金） 18:02
 <br>
+[プロセカに...](https://x.com/pj_sekai/status/2136386974004994408)
+
+---
+
+**DATE**: 12/25（金） 18:02
+<br>
 [プロセカに...](https://x.com/pj_sekai/status/2136386973199638845)
 
 ---
@@ -516,13 +562,7 @@
 
 **DATE**: 12/25（金） 18:02
 <br>
-[プロセカに...](https://x.com/pj_sekai/status/2136386974004994408)
-
----
-
-**DATE**: 12/25（金） 18:02
-<br>
-[プロセカに...](https://x.com/pj_sekai/status/2136386971622621658)
+[12月26...](https://x.com/pj_sekai/status/2136386970221732038)
 
 ---
 
@@ -534,7 +574,7 @@
 
 **DATE**: 12/25（金） 18:02
 <br>
-[12月26...](https://x.com/pj_sekai/status/2136386970221732038)
+[プロセカに...](https://x.com/pj_sekai/status/2136386971622621658)
 
 ---
 
@@ -1476,13 +1516,13 @@
 
 **DATE**: 12/11（金） 12:04
 <br>
-[「無極の業...](https://x.com/pj_sekai/status/2131223453747593230)
+[【発声練習...](https://x.com/pj_sekai/status/2131223456046030879)
 
 ---
 
 **DATE**: 12/11（金） 12:04
 <br>
-[【発声練習...](https://x.com/pj_sekai/status/2131223456046030879)
+[「無極の業...](https://x.com/pj_sekai/status/2131223453747593230)
 
 ---
 
@@ -1680,7 +1720,7 @@
 
 **DATE**: 12/01（火） 17:13
 <br>
-[NEWS内...](https://x.com/pj_sekai/status/2127677414679691669)
+[👗一緒につ...](https://x.com/pj_sekai/status/2127677412108571050)
 <br>
 #プロセカ衣装デザイン
 
@@ -1688,7 +1728,7 @@
 
 **DATE**: 12/01（火） 17:13
 <br>
-[👗一緒につ...](https://x.com/pj_sekai/status/2127677412108571050)
+[NEWS内...](https://x.com/pj_sekai/status/2127677414679691669)
 <br>
 #プロセカ衣装デザイン
 
