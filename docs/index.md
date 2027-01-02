@@ -1,7 +1,7 @@
 
 ## プロセカX(旧Twitter) 投稿記録
 当サイトは非公式です。プロセカ運営とは関係がありません。
-### 最終更新：2027/01/02 03:31
+### 最終更新：2027/01/02 09:32
 
 
 ---
@@ -114,6 +114,18 @@
 
 ---
 
+**DATE**: 12/31（木） 15:25
+<br>
+[🙏新春！プ...](https://x.com/pj_sekai/status/2138521858781884740)
+
+---
+
+**DATE**: 12/31（木） 15:24
+<br>
+[待合エリア...](https://x.com/pj_sekai/status/2138521695082491998)
+
+---
+
 **DATE**: 12/31（木） 15:24
 <br>
 [🎆カウント...](https://x.com/pj_sekai/status/2138521579395104928)
@@ -132,25 +144,25 @@
 
 **DATE**: 12/31（木） 12:52
 <br>
-[「[202...](https://x.com/pj_sekai/status/2138483507873849445)
+[【伝説の餅...](https://x.com/pj_sekai/status/2138483510222733454)
 
 ---
 
 **DATE**: 12/31（木） 12:52
 <br>
-[【伝説の餅...](https://x.com/pj_sekai/status/2138483510222733454)
-
----
-
-**DATE**: 12/31（木） 12:51
-<br>
-[「[202...](https://x.com/pj_sekai/status/2138483231804780704)
+[「[202...](https://x.com/pj_sekai/status/2138483507873849445)
 
 ---
 
 **DATE**: 12/31（木） 12:51
 <br>
 [【とってお...](https://x.com/pj_sekai/status/2138483233847406843)
+
+---
+
+**DATE**: 12/31（木） 12:51
+<br>
+[「[202...](https://x.com/pj_sekai/status/2138483231804780704)
 
 ---
 
@@ -588,13 +600,13 @@
 
 **DATE**: 12/25（金） 18:02
 <br>
-[プロセカに...](https://x.com/pj_sekai/status/2136386970880213212)
+[12月26...](https://x.com/pj_sekai/status/2136386970221732038)
 
 ---
 
 **DATE**: 12/25（金） 18:02
 <br>
-[12月26...](https://x.com/pj_sekai/status/2136386970221732038)
+[プロセカに...](https://x.com/pj_sekai/status/2136386970880213212)
 
 ---
 
@@ -1740,7 +1752,7 @@
 
 **DATE**: 12/01（火） 17:13
 <br>
-[👗一緒につ...](https://x.com/pj_sekai/status/2127677412108571050)
+[NEWS内...](https://x.com/pj_sekai/status/2127677414679691669)
 <br>
 #プロセカ衣装デザイン
 
@@ -1748,7 +1760,7 @@
 
 **DATE**: 12/01（火） 17:13
 <br>
-[NEWS内...](https://x.com/pj_sekai/status/2127677414679691669)
+[👗一緒につ...](https://x.com/pj_sekai/status/2127677412108571050)
 <br>
 #プロセカ衣装デザイン
 
@@ -1808,13 +1820,13 @@
 
 **DATE**: 11/30（月） 19:41
 <br>
-[【v7.1...](https://x.com/pj_sekai/status/2127352425648656547)
+[【v7.1...](https://x.com/pj_sekai/status/2127352427435475257)
 
 ---
 
 **DATE**: 11/30（月） 19:41
 <br>
-[【v7.1...](https://x.com/pj_sekai/status/2127352427435475257)
+[【v7.1...](https://x.com/pj_sekai/status/2127352425648656547)
 
 ---
 
@@ -3483,13 +3495,13 @@
 
 **DATE**: 10/31（土） 12:14
 <br>
-[【鍵を壊す...](https://x.com/pj_sekai/status/2116368062131880045)
+[「Lit ...](https://x.com/pj_sekai/status/2116368059934089570)
 
 ---
 
 **DATE**: 10/31（土） 12:14
 <br>
-[「Lit ...](https://x.com/pj_sekai/status/2116368059934089570)
+[【鍵を壊す...](https://x.com/pj_sekai/status/2116368062131880045)
 
 ---
 
@@ -4789,13 +4801,13 @@
 
 **DATE**: 10/12（月） 12:16
 <br>
-[【先輩から...](https://x.com/pj_sekai/status/2109483326067372201)
+[「Soun...](https://x.com/pj_sekai/status/2109483323798286336)
 
 ---
 
 **DATE**: 10/12（月） 12:16
 <br>
-[「Soun...](https://x.com/pj_sekai/status/2109483323798286336)
+[【先輩から...](https://x.com/pj_sekai/status/2109483326067372201)
 
 ---
 
@@ -5476,252 +5488,6 @@
 [本日0時よ...](https://x.com/pj_sekai/status/2104959128536047684)
 <br>
 #プロセカ6周年
-
----
-
-**DATE**: 09/30（水） 00:26
-<br>
-[㊗️6周年...](https://x.com/pj_sekai/status/2104955864461557774)
-<br>
-#プロセカ6周年
-
----
-
-**DATE**: 09/30（水） 00:24
-<br>
-[6周年記念...](https://x.com/pj_sekai/status/2104955461615411566)
-<br>
-#プロセカ6周年
-
----
-
-**DATE**: 09/30（水） 00:21
-<br>
-[本日0時よ...](https://x.com/pj_sekai/status/2104954785640358232)
-<br>
-#プロセカ6周年
-
----
-
-**DATE**: 09/30（水） 00:18
-<br>
-[🎊6thア...](https://x.com/pj_sekai/status/2104953927661932794)
-<br>
-#プロセカ6周年 #SEKAIanniversary
-
----
-
-**DATE**: 09/30（水） 00:09
-<br>
-[プロジェク...](https://x.com/pj_sekai/status/2104951686053933148)
-<br>
-#プロセカ6周年
-
----
-
-**DATE**: 09/30（水） 00:03
-<br>
-[【#プロセ...](https://x.com/pj_sekai/status/2104950170077249658)
-<br>
-#プロセカ6周年 #プロセカ6周年 #SEKAIanniversary
-
----
-
-**DATE**: 09/30（水） 00:02
-<br>
-[🌟プロジェ...](https://x.com/pj_sekai/status/2104950007980085615)
-<br>
-#プロセカ6周年 #プロセカ6周年イラスト
-
----
-
-**DATE**: 09/29（火） 23:55
-<br>
-[全世界プロ...](https://x.com/pj_sekai/status/2104948159181148277)
-<br>
-#プロセカ6周年 #SEKAIanniversary
-
----
-
-**DATE**: 09/29（火） 23:54
-<br>
-[全世界プロ...](https://x.com/pj_sekai/status/2104947842762821729)
-<br>
-#プロセカ6周年 #SEKAIanniversary
-
----
-
-**DATE**: 09/29（火） 23:51
-<br>
-[全世界プロ...](https://x.com/pj_sekai/status/2104947224929357868)
-<br>
-#プロセカ6周年 #SEKAIanniversary
-
----
-
-**DATE**: 09/29（火） 23:50
-<br>
-[全世界プロ...](https://x.com/pj_sekai/status/2104946956871389405)
-<br>
-#プロセカ6周年 #SEKAIanniversary
-
----
-
-**DATE**: 09/29（火） 23:48
-<br>
-[全世界プロ...](https://x.com/pj_sekai/status/2104946523180351597)
-<br>
-#プロセカ6周年 #SEKAIanniversary
-
----
-
-**DATE**: 09/29（火） 23:46
-<br>
-[全世界プロ...](https://x.com/pj_sekai/status/2104945815785738275)
-<br>
-#プロセカ6周年 #SEKAIanniversary
-
----
-
-**DATE**: 09/29（火） 23:45
-<br>
-[全世界プロ...](https://x.com/pj_sekai/status/2104945571064942698)
-<br>
-#プロセカ6周年 #SEKAIanniversary
-
----
-
-**DATE**: 09/29（火） 23:44
-<br>
-[全世界プロ...](https://x.com/pj_sekai/status/2104945335080751476)
-<br>
-#プロセカ6周年 #SEKAIanniversary
-
----
-
-**DATE**: 09/29（火） 23:43
-<br>
-[全世界プロ...](https://x.com/pj_sekai/status/2104945109565624349)
-<br>
-#プロセカ6周年 #SEKAIanniversary
-
----
-
-**DATE**: 09/29（火） 23:42
-<br>
-[全世界プロ...](https://x.com/pj_sekai/status/2104944802798457011)
-<br>
-#プロセカ6周年 #SEKAIanniversary
-
----
-
-**DATE**: 09/29（火） 23:40
-<br>
-[全世界プロ...](https://x.com/pj_sekai/status/2104944354133676239)
-<br>
-#プロセカ6周年 #SEKAIanniversary
-
----
-
-**DATE**: 09/29（火） 23:39
-<br>
-[全世界プロ...](https://x.com/pj_sekai/status/2104944130917031941)
-<br>
-#プロセカ6周年 #SEKAIanniversary
-
----
-
-**DATE**: 09/29（火） 23:37
-<br>
-[全世界プロ...](https://x.com/pj_sekai/status/2104943669656895490)
-<br>
-#プロセカ6周年 #SEKAIanniversary
-
----
-
-**DATE**: 09/29（火） 23:35
-<br>
-[全世界プロ...](https://x.com/pj_sekai/status/2104943198430965782)
-<br>
-#プロセカ6周年 #SEKAIanniversary
-
----
-
-**DATE**: 09/29（火） 23:34
-<br>
-[全世界プロ...](https://x.com/pj_sekai/status/2104942945690612131)
-<br>
-#プロセカ6周年 #SEKAIanniversary
-
----
-
-**DATE**: 09/29（火） 23:33
-<br>
-[全世界プロ...](https://x.com/pj_sekai/status/2104942708435611978)
-<br>
-#プロセカ6周年 #SEKAIanniversary
-
----
-
-**DATE**: 09/29（火） 23:32
-<br>
-[全世界プロ...](https://x.com/pj_sekai/status/2104942485386797185)
-<br>
-#プロセカ6周年 #SEKAIanniversary
-
----
-
-**DATE**: 09/29（火） 23:32
-<br>
-[全世界プロ...](https://x.com/pj_sekai/status/2104942384677285953)
-<br>
-#プロセカ6周年 #SEKAIanniversary
-
----
-
-**DATE**: 09/29（火） 23:31
-<br>
-[全世界プロ...](https://x.com/pj_sekai/status/2104942144247202166)
-<br>
-#プロセカ6周年 #SEKAIanniversary
-
----
-
-**DATE**: 09/29（火） 23:30
-<br>
-[全世界プロ...](https://x.com/pj_sekai/status/2104941846581629059)
-<br>
-#プロセカ6周年 #SEKAIanniversary
-
----
-
-**DATE**: 09/29（火） 23:27
-<br>
-[㊗️6周年...](https://x.com/pj_sekai/status/2104941117993345069)
-<br>
-#SEKAIanniversary #プロセカ6周年
-
----
-
-**DATE**: 09/29（火） 23:22
-<br>
-[生放送中に...](https://x.com/pj_sekai/status/2104939987380969598)
-<br>
-#プロセカ6周年 #プロセカ6周年 #プロセカ6周年
-
----
-
-**DATE**: 09/29（火） 23:20
-<br>
-[㊗️プロジ...](https://x.com/pj_sekai/status/2104939320130031929)
-<br>
-#プロセカ6周年
-
----
-
-**DATE**: 09/29（火） 20:00
-<br>
-[㊗️プロジ...](https://x.com/pj_sekai/status/2104888941925011563)
 
 <script>
 let nowDt = new Date();
